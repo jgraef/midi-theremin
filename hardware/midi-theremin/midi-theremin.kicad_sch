@@ -2183,6 +2183,12 @@
 		(uuid "5d89cc6b-f0d1-4e3c-9b71-bee2c725c9cd")
 	)
 	(junction
+		(at 58.42 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "705b4a01-c1e9-4630-bf90-113bc7fcbfbb")
+	)
+	(junction
 		(at 345.44 186.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2237,6 +2243,16 @@
 			(type default)
 		)
 		(uuid "0aa2a8c0-aed9-46c3-bc3a-558a0029941f")
+	)
+	(wire
+		(pts
+			(xy 58.42 66.04) (xy 58.42 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15eba19e-96a6-4bc8-9847-6844f0b099cf")
 	)
 	(wire
 		(pts
@@ -2587,16 +2603,6 @@
 			(type default)
 		)
 		(uuid "c86e164d-d127-4e94-8488-ca12df49f2c0")
-	)
-	(wire
-		(pts
-			(xy 49.53 85.09) (xy 58.42 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c99dfeb3-e45d-4d5b-89a4-56c5a7e3686a")
 	)
 	(wire
 		(pts
@@ -3492,85 +3498,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Antenna")
-		(at 49.53 80.01 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2085dfe2-89d4-4b2b-bc6e-09a6a095360c")
-		(property "Reference" "AE1"
-			(at 46.99 79.3749 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Antenna"
-			(at 46.99 81.9149 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.53 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Antenna"
-			(at 49.53 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2c747b12-a05f-4e4c-98ab-e01dd38f6f02")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "AE1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 74.93 102.87 0)
 		(unit 1)
@@ -3881,6 +3808,88 @@
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 58.42 62.23 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f36046f-2ea1-4e09-a21e-032a85752c84")
+		(property "Reference" "C9"
+			(at 62.23 60.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "220p"
+			(at 62.23 63.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.4548 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 58.42 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cbb0be30-0a2b-42e6-82cd-6c4434ed0998")
+		)
+		(pin "2"
+			(uuid "72688b0e-e05c-4e08-9c5b-a1100c8a3270")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -4399,6 +4408,85 @@
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Antenna")
+		(at 58.42 53.34 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e20dd8a-18a6-414e-ada5-e5626c1d390b")
+		(property "Reference" "AE1"
+			(at 55.88 52.7049 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Antenna"
+			(at 55.88 55.2449 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Antenna"
+			(at 58.42 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "083787b9-b9a7-4403-9db4-ff87ae46ebd4")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "AE1")
 					(unit 1)
 				)
 			)
@@ -6163,7 +6251,7 @@
 				)
 			)
 		)
-		(property "Value" "L"
+		(property "Value" "2.2m"
 			(at 67.31 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
