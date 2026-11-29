@@ -16,7 +16,7 @@ use embassy_stm32::{
 use embassy_usb::{
     Builder,
     Handler,
-    class::midi::{
+    class::midi::device::{
         MidiClass,
         MidiClassConfig,
         MidiClassState,

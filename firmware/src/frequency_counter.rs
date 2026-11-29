@@ -46,9 +46,8 @@ impl<'d> FrequencyCounter<'d> {
     pub async fn wait(&self) -> FrequencyMeasurement {
         loop {
             self.pwm_input.wait_for_period().await;
-            let measurement = self.read();
 
-            if measurement.is_valid() {
+            if let Some(measurement) = self.read() {
                 return measurement;
             }
             else {
@@ -58,14 +57,14 @@ impl<'d> FrequencyCounter<'d> {
         }
     }
 
-    pub fn read(&self) -> FrequencyMeasurement {
-        let period_ticks = self.pwm_input.get_period_ticks();
-        let width_ticks = self.pwm_input.get_width_ticks();
+    pub fn read(&self) -> Option<FrequencyMeasurement> {
+        let period_ticks = self.pwm_input.get_period_ticks()?;
+        let width_ticks = self.pwm_input.get_width_ticks()?;
 
-        FrequencyMeasurement {
+        Some(FrequencyMeasurement {
             period_ticks,
             width_ticks,
-        }
+        })
     }
 }
 
@@ -90,10 +89,6 @@ impl FrequencyMeasurement {
 
     pub fn frequency(&self, timer_frequency: Hertz) -> f32 {
         timer_frequency.0 as f32 / self.period_ticks as f32
-    }
-
-    pub fn is_valid(&self) -> bool {
-        self.period_ticks > 0 && self.width_ticks > 0
     }
 }
 

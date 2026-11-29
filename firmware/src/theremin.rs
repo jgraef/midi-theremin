@@ -129,8 +129,7 @@ pub async fn run(peripherals: Peripherals, channel: channel::Receiver) {
     loop {
         match select(log_ticker.next(), channel.receive_command()).await {
             Either::First(()) => {
-                let measurement = frequency_counter.read();
-                if measurement.is_valid() {
+                if let Some(measurement) = frequency_counter.read() {
                     defmt::info!(
                         "f={=f32}, d={=f32}",
                         measurement.frequency(TIMER_FREQUENCY),
