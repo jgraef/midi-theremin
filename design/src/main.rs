@@ -1,7 +1,6 @@
 pub mod util;
 
 use std::{
-    cmp::Reverse,
     f64::consts::TAU,
     path::PathBuf,
 };

@@ -28,4 +28,7 @@ pub enum Command {
         duty_cycle: Option<u8>,
     },
     DisableReferenceOscillator,
+    SetPitchAdjust {
+        value: u8,
+    },
 }

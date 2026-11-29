@@ -264,6 +264,10 @@ impl Handler for VendorHandler {
                             self.channel
                                 .try_send_command(channel::Command::DisableReferenceOscillator);
                         }
+                        protocol::Command::SetPitchAdjust { value } => {
+                            self.channel
+                                .try_send_command(channel::Command::SetPitchAdjust { value });
+                        }
                     }
 
                     Some(OutResponse::Accepted)

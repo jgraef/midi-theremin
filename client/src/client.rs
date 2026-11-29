@@ -127,4 +127,9 @@ impl Client {
         self.send_command(&protocol::Command::DisableReferenceOscillator)
             .await
     }
+
+    pub async fn set_pitch_adjust(&mut self, value: u8) -> Result<(), Error> {
+        self.send_command(&protocol::Command::SetPitchAdjust { value })
+            .await
+    }
 }

@@ -10,9 +10,11 @@ use embassy_stm32::{
     },
     peripherals::{
         PA1,
+        PA6,
         PA8,
         TIM1,
         TIM2,
+        TIM3,
     },
     time::Hertz,
     timer::{
@@ -40,11 +42,17 @@ use crate::{
 
 #[allow(non_snake_case)]
 pub struct Peripherals {
+    // frequency counter
     pub TIM2: Peri<'static, TIM2>,
     pub PA1: Peri<'static, PA1>,
 
+    // reference oscillator
     pub TIM1: Peri<'static, TIM1>,
     pub PA8: Peri<'static, PA8>,
+
+    // pitch control signal
+    pub TIM3: Peri<'static, TIM3>,
+    pub PA6: Peri<'static, PA6>,
 }
 
 const TIMER_FREQUENCY: Hertz = Hertz(1_000_000);
@@ -74,6 +82,10 @@ where
             None,
             DEFAULT_REFERENCE_FREQUENCY,
             Default::default(),
+        );
+        defmt::debug!(
+            "reference oscillator max duty cycle: {=u32}",
+            pwm.max_duty_cycle()
         );
 
         pwm.ch1()
@@ -110,12 +122,33 @@ where
 
 #[embassy_executor::task]
 pub async fn run(peripherals: Peripherals, channel: channel::Receiver) {
-    let mut reference_oscillator = ReferenceOscillator::new(peripherals.TIM1, peripherals.PA8);
+    let mut reference_oscillator = ReferenceOscillator::new(
+        // todo: which timer to use?
+        peripherals.TIM1,
+        peripherals.PA8,
+    );
+
     let frequency_counter = FrequencyCounter::new(
+        // todo: which timer to use? maybe TIM1 would give better resolution?
         peripherals.TIM2,
         peripherals.PA1,
         Pull::Down,
         TIMER_FREQUENCY,
+    );
+
+    let mut pitch_adjust = SimplePwm::new(
+        peripherals.TIM3,
+        Some(PwmPin::new(peripherals.PA6, OutputType::PushPull)),
+        None,
+        None,
+        None,
+        Hertz(1_000_000),
+        Default::default(),
+    );
+    pitch_adjust.ch1().enable();
+    defmt::debug!(
+        "pitch adjust max duty cycle: {=u32}",
+        pitch_adjust.max_duty_cycle()
     );
 
     // configure reference oscillator with defaults
@@ -152,6 +185,9 @@ pub async fn run(peripherals: Peripherals, channel: channel::Receiver) {
                     }
                     Command::DisableReferenceOscillator => {
                         reference_oscillator.disable();
+                    }
+                    Command::SetPitchAdjust { value } => {
+                        pitch_adjust.ch1().set_duty_cycle_percent(value);
                     }
                 }
             }

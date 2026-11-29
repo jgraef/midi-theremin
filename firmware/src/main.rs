@@ -104,6 +104,8 @@ async fn main(spawner: Spawner) {
             PA1: peripherals.PA1,
             TIM1: peripherals.TIM1,
             PA8: peripherals.PA8,
+            TIM3: peripherals.TIM3,
+            PA6: peripherals.PA6,
         },
         receiver
     )));

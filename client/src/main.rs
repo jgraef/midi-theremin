@@ -37,6 +37,10 @@ async fn main() -> Result<(), Error> {
             let mut client = Client::open().await?;
             client.disable_reference_oscillator().await?;
         }
+        Command::SetPitchAdjust { value } => {
+            let mut client = Client::open().await?;
+            client.set_pitch_adjust(value).await?;
+        }
     }
 
     Ok(())
@@ -69,4 +73,8 @@ enum Command {
     },
 
     DisableOscillator,
+
+    SetPitchAdjust {
+        value: u8,
+    },
 }
