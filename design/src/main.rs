@@ -40,18 +40,24 @@ fn main() -> Result<(), Error> {
             // thus a total of 387072 configurations. this is not too much to
             // exhaustively search.
 
+            let v_cc = 3.3;
+            let base_emitter_on_voltage = 0.66;
+
             let parts = Parts::from_path(&parts)?;
 
-            let designs = Oscillator::design(&parts, options.c_antenna);
+            let designs = Oscillator::design(&parts, options.c_variable, v_cc);
 
             // filter designs
             let f_in_range = |f| f >= options.min_frequency && f <= options.max_frequency;
+            let check_base_voltage = |v| v > base_emitter_on_voltage;
+
             let mut designs = designs
                 .filter(|(_, analysis)| {
                     f_in_range(analysis.f_0)
                             //&& f_in_range(analysis.f_1)
                             && analysis.f_d >= options.min_frequency_range
                             && analysis.f_d <= options.max_frequency_range
+                            && check_base_voltage(analysis.v_0) && check_base_voltage(analysis.v_1)
                 })
                 .collect::<Vec<_>>();
 
@@ -109,8 +115,8 @@ enum Command {
 
 #[derive(Clone, Copy, Debug, clap::Args)]
 struct Options {
-    #[clap(short = 'a', long = "antenna_capacitance", value_parser = si::parse_capacitance::<f64>, default_value = "2 pF")]
-    c_antenna: f64,
+    #[clap(short = 'x', long = "variable_capacitance", value_parser = si::parse_capacitance::<f64>, default_value = "2 pF")]
+    c_variable: f64,
 
     #[clap(short = 'f', long, value_parser = si::parse_frequency::<f64>, default_value = "300 kHz")]
     min_frequency: f64,
@@ -141,6 +147,12 @@ struct Analysis {
 
     #[tabled(rename = "δf", format("{:.2}", si::format(self.f_d, "Hz")))]
     f_d: f64,
+
+    #[tabled(rename = "v_0", format("{:.2}", si::format(self.v_0, "V")))]
+    v_0: f64,
+
+    #[tabled(rename = "v_1", format("{:.2}", si::format(self.v_1, "V")))]
+    v_1: f64,
 }
 
 #[derive(Clone, Copy, Debug, Tabled)]
@@ -159,13 +171,14 @@ struct Oscillator {
 }
 
 impl Oscillator {
-    fn design(parts: &Parts, c_antenna: f64) -> impl Iterator<Item = (Oscillator, Analysis)> {
-        let capacitors = parts
-            .capacitors
-            .iter()
-            .copied()
-            // todo: add filters like this to options?
-            .filter(|capacitance| *capacitance < 101e-9);
+    fn design(
+        parts: &Parts,
+        c_antenna: f64,
+        v_cc: f64,
+    ) -> impl Iterator<Item = (Oscillator, Analysis)> {
+        let capacitors = parts.capacitors.iter().copied();
+        // todo: add filters like this to options?
+        //.filter(|capacitance| *capacitance < 200e-9 && *capacitance > 50e-12);
 
         iproduct!(
             parts.inductors.iter().copied(),
@@ -181,43 +194,54 @@ impl Oscillator {
                 c_decoupling: Some(c_decoupling),
             };
 
-            let analysis = design.analyze(c_antenna);
+            let analysis = design.analyze(c_antenna, v_cc);
 
             (design, analysis)
         })
     }
 
-    fn analyze(&self, c_antenna: f64) -> Analysis {
+    fn analyze(&self, c_antenna: f64, v_cc: f64) -> Analysis {
         let f_0 = self.resonant_frequency(0.0);
         let f_1 = self.resonant_frequency(c_antenna);
         assert!(f_1 <= f_0);
+
+        let v_0 = self.voltage_divider(c_antenna, v_cc);
+        let v_1 = self.voltage_divider(c_antenna, v_cc);
 
         let analysis = Analysis {
             f_0,
             f_1,
             f_d: f_0 - f_1,
+            v_0,
+            v_1,
         };
 
         analysis
     }
 
-    fn resonant_frequency(&self, c_antenna: f64) -> f64 {
-        let c_control = if let Some(c_decoupling) = self.c_decoupling {
+    fn c_control(&self, c_antenna: f64) -> f64 {
+        if let Some(c_decoupling) = self.c_decoupling {
             1.0 / (1.0 / c_decoupling + 1.0 / c_antenna)
         }
         else {
             c_antenna
-        };
+        }
+    }
 
-        let c_tank = 1.0 / (1.0 / (c_control + self.c_1) + 1.0 / self.c_2);
-
+    fn c_tank(&self, c_antenna: f64) -> f64 {
         // todo: do we need to take into account the decoupling capacitor at the
         // base of the transistor? let c_tank = 1.0 / (1.0 / 100e-9 + 1.0 /
         // c_tank);
 
-        let f = 1.0 / (TAU * (self.l * c_tank).sqrt());
+        1.0 / (1.0 / (self.c_control(c_antenna) + self.c_1) + 1.0 / self.c_2)
+    }
 
-        f
+    fn resonant_frequency(&self, c_antenna: f64) -> f64 {
+        1.0 / (TAU * (self.l * self.c_tank(c_antenna)).sqrt())
+    }
+
+    fn voltage_divider(&self, c_antenna: f64, v_cc: f64) -> f64 {
+        v_cc / self.c_2 * self.c_tank(c_antenna)
     }
 }
 
