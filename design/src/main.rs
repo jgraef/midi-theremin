@@ -31,7 +31,7 @@ fn main() -> Result<(), Error> {
     let args = Args::parse();
 
     match args.command {
-        Command::Oscillator {
+        Command::Colpitts {
             parts,
             limit,
             options,
@@ -84,13 +84,45 @@ fn main() -> Result<(), Error> {
                 designs.truncate(limit);
             }
 
-            let mut table = Table::new(&designs);
-            table.with(Style::markdown());
-            println!("{table}");
+            print_table(&designs);
+        }
+
+        Command::Pwm {
+            base_frequency,
+            max_prescaler,
+            min_frequency,
+            max_frequency,
+        } => {
+            #[derive(Debug, Tabled)]
+            struct Row {
+                psc: u64,
+
+                #[tabled(format("{:.2}", si::format(self.f, "Hz")))]
+                f: f64,
+            }
+
+            let rows = (1..=max_prescaler)
+                .map(|psc| {
+                    let f = base_frequency / psc as f64;
+                    Row { psc, f }
+                })
+                .filter(|row| row.f >= min_frequency && row.f <= max_frequency)
+                .collect::<Vec<_>>();
+
+            print_table(&rows);
         }
     }
 
     Ok(())
+}
+
+fn print_table<T>(rows: impl AsRef<[T]>)
+where
+    T: Tabled,
+{
+    let mut table = Table::new(rows.as_ref());
+    table.with(Style::markdown());
+    println!("{table}");
 }
 
 #[derive(Debug, Parser)]
@@ -101,7 +133,7 @@ struct Args {
 
 #[derive(Debug, Subcommand)]
 enum Command {
-    Oscillator {
+    Colpitts {
         #[clap(long, default_value = "./parts.json")]
         parts: PathBuf,
 
@@ -110,6 +142,19 @@ enum Command {
 
         #[clap(flatten)]
         options: Options,
+    },
+    Pwm {
+        #[clap(short, long, value_parser = si::parse_frequency::<f64>, default_value = "84 MHz")]
+        base_frequency: f64,
+
+        #[clap(short, long, default_value = "65536")]
+        max_prescaler: u64,
+
+        #[clap(short = 'f', long, value_parser = si::parse_frequency::<f64>, default_value = "300 kHz")]
+        min_frequency: f64,
+
+        #[clap(short = 'F', long, value_parser = si::parse_frequency::<f64>, default_value = "500 kHz")]
+        max_frequency: f64,
     },
 }
 

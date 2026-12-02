@@ -32,6 +32,16 @@ async fn main(spawner: Spawner) {
     {
         use embassy_stm32::rcc::*;
 
+        // Note:
+        //
+        // APB1: TIM2, TIM3, TIM4, TIM5
+        // ABP2: TIM1, TIM9, TIM10, TIM11
+        //
+        // When the APB prescaler is greater than 1, the timer
+        // clock is typically twice the corresponding APB bus clock.
+        //
+        // so all timers use a 84 MHz base.
+
         // The Black Pill board has an external 25 MHz crystal oscillator
         config.rcc.hse = Some(Hse {
             freq: Hertz(25_000_000),
