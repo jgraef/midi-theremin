@@ -8,6 +8,10 @@ use nusb::{
         Recipient,
     },
 };
+use protocol::{
+    DutyCycle,
+    Oscillator,
+};
 
 #[derive(Debug, thiserror::Error)]
 pub enum Error {
@@ -18,7 +22,7 @@ pub enum Error {
     UsbTransfer(#[from] nusb::transfer::TransferError),
 
     #[error(transparent)]
-    UsbActiveConfigurationErrorr(#[from] nusb::ActiveConfigurationError),
+    UsbActiveConfigurationError(#[from] nusb::ActiveConfigurationError),
 
     #[error("Device not found")]
     DeviceNotFound,
@@ -111,25 +115,57 @@ impl Client {
         self.send_command(&protocol::Command::Ping).await
     }
 
-    pub async fn configure_reference_oscillator(
+    pub async fn enable_reference_oscillator(
         &mut self,
-        frequency: Option<u32>,
-        duty_cycle: Option<u8>,
+        oscillator: Oscillator,
+        enable: bool,
     ) -> Result<(), Error> {
-        self.send_command(&protocol::Command::ConfigureReferenceOscillator {
+        self.send_command(&protocol::Command::EnableReferenceOscillator { oscillator, enable })
+            .await
+    }
+
+    pub async fn set_reference_oscillator_frequency(
+        &mut self,
+        oscillator: Oscillator,
+        frequency: u32,
+    ) -> Result<(), Error> {
+        self.send_command(&protocol::Command::SetReferenceOscillatorFrequency {
+            oscillator,
             frequency,
+        })
+        .await
+    }
+
+    pub async fn set_reference_oscillator_duty_cycle(
+        &mut self,
+        oscillator: Oscillator,
+        duty_cycle: DutyCycle,
+    ) -> Result<(), Error> {
+        self.send_command(&protocol::Command::SetReferenceOscillatorDutyCycle {
+            oscillator,
             duty_cycle,
         })
         .await
     }
 
-    pub async fn disable_reference_oscillator(&mut self) -> Result<(), Error> {
-        self.send_command(&protocol::Command::DisableReferenceOscillator)
-            .await
+    pub async fn set_reference_oscillator_null(
+        &mut self,
+        oscillator: Oscillator,
+        frequency_offset: DutyCycle,
+    ) -> Result<(), Error> {
+        self.send_command(&protocol::Command::SetOscillatorNull {
+            oscillator,
+            frequency_offset,
+        })
+        .await
     }
 
-    pub async fn set_pitch_adjust(&mut self, value: u8) -> Result<(), Error> {
-        self.send_command(&protocol::Command::SetPitchAdjust { value })
+    pub async fn set_output(
+        &mut self,
+        oscillator: Oscillator,
+        value: DutyCycle,
+    ) -> Result<(), Error> {
+        self.send_command(&protocol::Command::SetOutput { oscillator, value })
             .await
     }
 }

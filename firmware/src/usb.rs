@@ -7,7 +7,6 @@ use embassy_stm32::{
         PA12,
         USB_OTG_FS,
     },
-    time::Hertz,
     usb::{
         Driver,
         InterruptHandler,
@@ -86,7 +85,8 @@ pub async fn run(peripherals: Peripherals, channel: channel::Sender) {
     let mut config = embassy_usb::Config::new(info::VENDOR_ID, info::PRODUCT_ID);
     config.manufacturer = Some(info::MANUFACTURER_NAME);
     config.product = Some(info::PRODUCT_NAME);
-    config.serial_number = Some("00000001"); // todo
+    // todo: either use unique device ID (RM 24.1) or flashed serial number.
+    config.serial_number = Some("00000001");
 
     // buffers
     let mut config_descriptor = [0; 256];
@@ -243,32 +243,8 @@ impl Handler for VendorHandler {
                         );
                     }
 
-                    match message.command {
-                        protocol::Command::Reset => {
-                            self.channel.try_send_command(channel::Command::Reset);
-                        }
-                        protocol::Command::Ping => {}
-                        protocol::Command::ConfigureReferenceOscillator {
-                            frequency,
-                            duty_cycle,
-                        } => {
-                            self.channel.try_send_command(
-                                channel::Command::ConfigureReferenceOscillator {
-                                    frequency: frequency.map(Hertz),
-                                    duty_cycle: duty_cycle
-                                        .map(|duty_cycle| duty_cycle.clamp(0, 100)),
-                                },
-                            );
-                        }
-                        protocol::Command::DisableReferenceOscillator => {
-                            self.channel
-                                .try_send_command(channel::Command::DisableReferenceOscillator);
-                        }
-                        protocol::Command::SetPitchAdjust { value } => {
-                            self.channel
-                                .try_send_command(channel::Command::SetPitchAdjust { value });
-                        }
-                    }
+                    self.channel
+                        .try_send_command(channel::Command::Vendor(message.command));
 
                     Some(OutResponse::Accepted)
                 }

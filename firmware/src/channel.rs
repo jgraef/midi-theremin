@@ -3,7 +3,6 @@ use defmt::{
     Format,
     unwrap,
 };
-use embassy_stm32::time::Hertz;
 use embassy_sync::{
     blocking_mutex::raw::NoopRawMutex,
     channel,
@@ -14,14 +13,7 @@ const CONTROL_CHANNEL_CAPACITY: usize = 64;
 #[derive(Format)]
 pub enum Command {
     Reset,
-    ConfigureReferenceOscillator {
-        frequency: Option<Hertz>,
-        duty_cycle: Option<u8>,
-    },
-    DisableReferenceOscillator,
-    SetPitchAdjust {
-        value: u8,
-    },
+    Vendor(protocol::Command),
 }
 
 pub fn new() -> (Sender, Receiver) {

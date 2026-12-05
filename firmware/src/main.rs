@@ -2,9 +2,11 @@
 #![no_main]
 
 pub mod channel;
+
 pub mod frequency_counter;
 pub mod midi;
 pub mod note;
+pub mod pwm_oscillator;
 pub mod theremin;
 pub mod usb;
 
@@ -107,22 +109,28 @@ async fn main(spawner: Spawner) {
         sender.clone(),
     )));
 
-    // frequency counter
+    // theremin
     spawner.spawn(unwrap!(theremin::run(
         theremin::Peripherals {
+            TIM10: peripherals.TIM10,
+            PB8: peripherals.PB8,
+            TIM11: peripherals.TIM11,
+            PB9: peripherals.PB9,
             TIM2: peripherals.TIM2,
             PA1: peripherals.PA1,
-            TIM1: peripherals.TIM1,
-            PA8: peripherals.PA8,
+            TIM5: peripherals.TIM5,
+            PA5: peripherals.PA5,
             TIM3: peripherals.TIM3,
             PA6: peripherals.PA6,
+            PA7: peripherals.PA7,
+            PB0: peripherals.PB0,
+            PB1: peripherals.PB1
         },
         receiver
     )));
 
     // blinky
     let mut led = Output::new(peripherals.PC13, Level::High, Speed::Low);
-
     loop {
         led.set_low();
         Timer::after_millis(2000).await;

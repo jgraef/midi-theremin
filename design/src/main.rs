@@ -99,15 +99,21 @@ fn main() -> Result<(), Error> {
 
                 #[tabled(format("{:.2}", si::format(self.f, "Hz")))]
                 f: f64,
+
+                #[tabled(format("{:.2}", si::format_or_else(self.df, "Hz", "")))]
+                df: Option<f64>,
             }
 
-            let rows = (1..=max_prescaler)
-                .map(|psc| {
-                    let f = base_frequency / psc as f64;
-                    Row { psc, f }
-                })
-                .filter(|row| row.f >= min_frequency && row.f <= max_frequency)
-                .collect::<Vec<_>>();
+            let mut rows = vec![];
+            let mut f_previous = None;
+            for psc in 1..=max_prescaler {
+                let f = base_frequency / psc as f64;
+                if f >= min_frequency && f <= max_frequency {
+                    let df = f_previous.map(|f_previous| f_previous - f);
+                    rows.push(Row { psc, f, df });
+                }
+                f_previous = Some(f);
+            }
 
             print_table(&rows);
         }

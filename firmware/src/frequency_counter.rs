@@ -1,9 +1,7 @@
 use embassy_stm32::{
     Peri,
-    bind_interrupts,
     gpio::Pull,
     interrupt::typelevel::Binding,
-    peripherals::TIM2,
     time::Hertz,
     timer::{
         CaptureCompareInterruptHandler,
@@ -17,43 +15,46 @@ use embassy_stm32::{
 };
 use embassy_time::Duration;
 
-bind_interrupts!(
-    struct Irqs {
-        TIM2 => CaptureCompareInterruptHandler<TIM2>;
-    }
-);
-
-pub struct FrequencyCounter<'d> {
-    pwm_input: PwmInput<'d, TIM2>,
+pub struct FrequencyCounter<'d, T>
+where
+    T: GeneralInstance4Channel,
+{
+    pwm_input: PwmInput<'d, T>,
+    previous: Option<FrequencyMeasurement>,
 }
 
-impl<'d> FrequencyCounter<'d> {
+impl<'d, T> FrequencyCounter<'d, T>
+where
+    T: GeneralInstance4Channel,
+{
     pub fn new<C>(
-        timer: Peri<'d, TIM2>,
-        pin: Peri<'d, impl TimerPin<TIM2, C>>,
+        timer: Peri<'d, T>,
+        pin: Peri<'d, impl TimerPin<T, C>>,
+        irq: impl Binding<T::CaptureCompareInterrupt, CaptureCompareInterruptHandler<T>> + 'd,
         pull: Pull,
         timer_frequency: Hertz,
     ) -> Self
     where
         C: PwmInputChannel,
     {
-        let mut pwm_input = C::new_pwm_input(timer, pin, Irqs, pull, timer_frequency);
+        let mut pwm_input = C::new_pwm_input(timer, pin, irq, pull, timer_frequency);
         pwm_input.enable();
 
-        Self { pwm_input }
+        Self {
+            pwm_input,
+            previous: None,
+        }
     }
 
-    pub async fn wait(&self) -> FrequencyMeasurement {
+    pub async fn wait(&mut self) -> Option<FrequencyMeasurement> {
         loop {
-            self.pwm_input.wait_for_period().await;
-
-            if let Some(measurement) = self.read() {
+            let measurement = self.read();
+            if measurement.is_some() || self.previous != measurement {
+                self.previous = measurement;
                 return measurement;
             }
-            else {
-                //defmt::warn!("invalid frequency measurement: {:?}",
-                // measurement);
-            }
+
+            self.pwm_input.wait_for_period().await;
         }
     }
 
@@ -68,7 +69,7 @@ impl<'d> FrequencyCounter<'d> {
     }
 }
 
-#[derive(Clone, Copy, defmt::Format)]
+#[derive(Clone, Copy, defmt::Format, PartialEq, Eq)]
 pub struct FrequencyMeasurement {
     pub period_ticks: u32,
     pub width_ticks: u32,
