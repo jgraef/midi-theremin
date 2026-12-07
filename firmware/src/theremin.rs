@@ -90,10 +90,11 @@ pub struct Peripherals {
     pub PB1: Peri<'static, PB1>,
 }
 
-const DETECTOR_FREQUENCY: Hertz = Hertz(1_000_000);
+// todo: what's the optimal detector clock frequency?
+const DETECTOR_FREQUENCY: Hertz = Hertz(4_000_000);
 const DETECTOR_PULL: Pull = Pull::Down;
 const CONTROL_FREQUENCY: Hertz = Hertz(1_000_000);
-const INPUT_UPDATE_INTERVAL: Duration = Duration::from_millis(10);
+const INPUT_UPDATE_INTERVAL: Duration = Duration::from_millis(500);
 
 pub struct Theremin {
     volume: Volume,
@@ -102,15 +103,15 @@ pub struct Theremin {
 
 impl Theremin {
     pub fn new(peripherals: Peripherals) -> Self {
-        let pitch_mixer = PwmOscillator::new(peripherals.TIM10, peripherals.PB8);
-        let volume_mixer = PwmOscillator::new(peripherals.TIM11, peripherals.PB9);
+        let volume_mixer = PwmOscillator::new(peripherals.TIM10, peripherals.PB8);
+        let pitch_mixer = PwmOscillator::new(peripherals.TIM11, peripherals.PB9);
 
         let pitch_detect = FrequencyCounter::new(
             peripherals.TIM5,
             peripherals.PA1,
             Irqs,
-            Pull::Down,
-            Hertz(1_000_000),
+            DETECTOR_PULL,
+            DETECTOR_FREQUENCY,
         );
         let volume_detect = FrequencyCounter::new(
             peripherals.TIM2,
@@ -159,14 +160,14 @@ impl Theremin {
         }
     }
 
-    pub fn read_input(&mut self) -> Option<PlayerInput> {
-        let volume = self.volume.detect.read()?;
-        let pitch = self.pitch.detect.read()?;
+    pub fn read_input(&mut self) -> PlayerInput {
+        let volume = self.volume.detect.read();
+        let pitch = self.pitch.detect.read();
 
-        Some(PlayerInput {
-            volume: volume.frequency(DETECTOR_FREQUENCY),
-            pitch: pitch.frequency(DETECTOR_FREQUENCY),
-        })
+        PlayerInput {
+            volume: volume.map(|measurement| measurement.period_ticks),
+            pitch: pitch.map(|measurement| measurement.period_ticks),
+        }
     }
 }
 
@@ -184,21 +185,21 @@ impl ControlSignal {
 struct Volume {
     null: ControlSignal,
     output: ControlSignal,
-    mixer: PwmOscillator<'static, TIM11, PB9>,
+    mixer: PwmOscillator<'static, TIM10, PB8>,
     detect: FrequencyCounter<'static, TIM2>,
 }
 
 struct Pitch {
     null: ControlSignal,
     output: ControlSignal,
-    mixer: PwmOscillator<'static, TIM10, PB8>,
+    mixer: PwmOscillator<'static, TIM11, PB9>,
     detect: FrequencyCounter<'static, TIM5>,
 }
 
 #[derive(Clone, Copy, Format)]
 pub struct PlayerInput {
-    pub volume: f32,
-    pub pitch: f32,
+    pub volume: Option<u32>,
+    pub pitch: Option<u32>,
 }
 
 macro_rules! with_section {
@@ -244,7 +245,13 @@ impl Reactor {
                     defmt::info!("received command: {:?}", command);
                     self.handle_command(command);
                 }
-                Either::Second(()) => {}
+                Either::Second(()) => {
+                    let input = self.theremin.read_input();
+                    if let Some(pitch_ticks) = input.pitch {
+                        let pitch_frequency = Hertz(DETECTOR_FREQUENCY.0 / pitch_ticks);
+                        defmt::debug!("player input: {} ({})", pitch_ticks, pitch_frequency);
+                    }
+                }
             }
         }
     }

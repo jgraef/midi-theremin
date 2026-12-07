@@ -76,14 +76,6 @@ pub struct FrequencyMeasurement {
 }
 
 impl FrequencyMeasurement {
-    pub fn period(&self) -> Duration {
-        Duration::from_micros(self.period_ticks.into())
-    }
-
-    pub fn width(&self) -> Duration {
-        Duration::from_micros(self.width_ticks.into())
-    }
-
     pub fn duty_cycle(&self) -> f32 {
         self.width_ticks as f32 / self.period_ticks as f32
     }
