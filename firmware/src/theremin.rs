@@ -1,38 +1,26 @@
-use defmt::Format;
 use embassy_futures::select::{
     Either,
     select,
 };
 use embassy_stm32::{
     Peri,
-    bind_interrupts,
-    gpio::{
-        OutputType,
-        Pull,
-    },
+    gpio::OutputType,
     peripherals::{
-        PA1,
-        PA5,
         PA6,
         PA7,
         PB0,
         PB1,
         PB8,
         PB9,
-        TIM2,
         TIM3,
-        TIM5,
         TIM10,
         TIM11,
     },
     time::Hertz,
-    timer::{
-        CaptureCompareInterruptHandler,
-        simple_pwm::{
-            PwmPin,
-            SimplePwm,
-            SimplePwmChannel,
-        },
+    timer::simple_pwm::{
+        PwmPin,
+        SimplePwm,
+        SimplePwmChannel,
     },
 };
 use embassy_time::{
@@ -45,16 +33,12 @@ use crate::{
         self,
         Command,
     },
-    frequency_counter::FrequencyCounter,
+    frequency_counter::{
+        DETECTOR_FREQUENCY,
+        Detector,
+    },
     pwm_oscillator::PwmOscillator,
 };
-
-bind_interrupts!(
-    struct Irqs {
-        TIM2 => CaptureCompareInterruptHandler<TIM2>;
-        TIM5 => CaptureCompareInterruptHandler<TIM5>;
-    }
-);
 
 #[allow(non_snake_case)]
 pub struct Peripherals {
@@ -65,14 +49,6 @@ pub struct Peripherals {
     // pitch reference oscillator
     pub TIM11: Peri<'static, TIM11>,
     pub PB9: Peri<'static, PB9>,
-
-    // volume detector
-    pub TIM5: Peri<'static, TIM5>,
-    pub PA1: Peri<'static, PA1>,
-
-    // volume detector
-    pub TIM2: Peri<'static, TIM2>,
-    pub PA5: Peri<'static, PA5>,
 
     /// Timer for control signal PWM
     pub TIM3: Peri<'static, TIM3>,
@@ -91,35 +67,20 @@ pub struct Peripherals {
 }
 
 // todo: what's the optimal detector clock frequency?
-const DETECTOR_FREQUENCY: Hertz = Hertz(4_000_000);
-const DETECTOR_PULL: Pull = Pull::Down;
+
 const CONTROL_FREQUENCY: Hertz = Hertz(1_000_000);
-const INPUT_UPDATE_INTERVAL: Duration = Duration::from_millis(500);
+const INPUT_UPDATE_INTERVAL: Duration = Duration::from_millis(200);
 
 pub struct Theremin {
-    volume: Volume,
-    pitch: Pitch,
+    volume_controls: VolumeControls,
+    pitch_controls: PitchControls,
+    detect: Detector,
 }
 
 impl Theremin {
-    pub fn new(peripherals: Peripherals) -> Self {
+    pub fn new(peripherals: Peripherals, detect: Detector) -> Self {
         let volume_mixer = PwmOscillator::new(peripherals.TIM10, peripherals.PB8);
         let pitch_mixer = PwmOscillator::new(peripherals.TIM11, peripherals.PB9);
-
-        let pitch_detect = FrequencyCounter::new(
-            peripherals.TIM5,
-            peripherals.PA1,
-            Irqs,
-            DETECTOR_PULL,
-            DETECTOR_FREQUENCY,
-        );
-        let volume_detect = FrequencyCounter::new(
-            peripherals.TIM2,
-            peripherals.PA5,
-            Irqs,
-            DETECTOR_PULL,
-            DETECTOR_FREQUENCY,
-        );
 
         let control_pwm = SimplePwm::new(
             peripherals.TIM3,
@@ -137,7 +98,7 @@ impl Theremin {
         control_channels.ch4.enable();
 
         Self {
-            volume: Volume {
+            volume_controls: VolumeControls {
                 null: ControlSignal {
                     channel: control_channels.ch1,
                 },
@@ -145,9 +106,8 @@ impl Theremin {
                     channel: control_channels.ch3,
                 },
                 mixer: volume_mixer,
-                detect: volume_detect,
             },
-            pitch: Pitch {
+            pitch_controls: PitchControls {
                 null: ControlSignal {
                     channel: control_channels.ch2,
                 },
@@ -155,18 +115,8 @@ impl Theremin {
                     channel: control_channels.ch4,
                 },
                 mixer: pitch_mixer,
-                detect: pitch_detect,
             },
-        }
-    }
-
-    pub fn read_input(&mut self) -> PlayerInput {
-        let volume = self.volume.detect.read();
-        let pitch = self.pitch.detect.read();
-
-        PlayerInput {
-            volume: volume.map(|measurement| measurement.period_ticks),
-            pitch: pitch.map(|measurement| measurement.period_ticks),
+            detect,
         }
     }
 }
@@ -182,35 +132,27 @@ impl ControlSignal {
     }
 }
 
-struct Volume {
+struct VolumeControls {
     null: ControlSignal,
     output: ControlSignal,
     mixer: PwmOscillator<'static, TIM10, PB8>,
-    detect: FrequencyCounter<'static, TIM2>,
 }
 
-struct Pitch {
+struct PitchControls {
     null: ControlSignal,
     output: ControlSignal,
     mixer: PwmOscillator<'static, TIM11, PB9>,
-    detect: FrequencyCounter<'static, TIM5>,
-}
-
-#[derive(Clone, Copy, Format)]
-pub struct PlayerInput {
-    pub volume: Option<u32>,
-    pub pitch: Option<u32>,
 }
 
 macro_rules! with_section {
     ($theremin:expr, $section:expr, |$var:ident| $body:tt) => {
         match $section {
             protocol::Oscillator::Volume => {
-                let $var = &mut $theremin.volume;
+                let $var = &mut $theremin.volume_controls;
                 { $body }
             }
             protocol::Oscillator::Pitch => {
-                let $var = &mut $theremin.pitch;
+                let $var = &mut $theremin.pitch_controls;
 
                 #[allow(unused_braces)]
                 {
@@ -246,10 +188,11 @@ impl Reactor {
                     self.handle_command(command);
                 }
                 Either::Second(()) => {
-                    let input = self.theremin.read_input();
-                    if let Some(pitch_ticks) = input.pitch {
-                        let pitch_frequency = Hertz(DETECTOR_FREQUENCY.0 / pitch_ticks);
-                        defmt::debug!("player input: {} ({})", pitch_ticks, pitch_frequency);
+                    let measurement = self.theremin.detect.read();
+
+                    if let Some(period_ticks) = measurement.pitch {
+                        let pitch_frequency = Hertz(DETECTOR_FREQUENCY.0 / period_ticks);
+                        defmt::debug!("player input: {} ({})", period_ticks, pitch_frequency);
                     }
                 }
             }
@@ -315,8 +258,8 @@ impl Reactor {
 }
 
 #[embassy_executor::task]
-pub async fn run(peripherals: Peripherals, channel: channel::Receiver) {
-    let theremin = Theremin::new(peripherals);
+pub async fn run(peripherals: Peripherals, detect: Detector, channel: channel::Receiver) {
+    let theremin = Theremin::new(peripherals, detect);
     let reactor = Reactor::new(theremin, channel);
     reactor.run().await;
 }

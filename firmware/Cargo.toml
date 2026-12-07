@@ -18,7 +18,7 @@ embassy-stm32 = { version = "0.6.0", git = "https://github.com/embassy-rs/embass
     "memory-x",
     "time-driver-tim4",
 ] }
-embassy-sync = { version = "0.8.0", git = "https://github.com/embassy-rs/embassy.git", features = [
+embassy-sync = { version = "0.9.0", git = "https://github.com/embassy-rs/embassy.git", features = [
     "defmt",
 ] }
 embassy-executor = { version = "0.10.0", git = "https://github.com/embassy-rs/embassy.git", features = [
@@ -27,14 +27,13 @@ embassy-executor = { version = "0.10.0", git = "https://github.com/embassy-rs/em
     "executor-interrupt",
     "defmt",
 ] }
-embassy-time = { version = "0.5.1", git = "https://github.com/embassy-rs/embassy.git", features = [
+embassy-time = { version = "0.5.2", git = "https://github.com/embassy-rs/embassy.git", features = [
     "defmt",
     "defmt-timestamp-uptime-ms",
     "tick-hz-32_768",
 ] }
-embassy-usb = { version = "0.6.0", git = "https://github.com/embassy-rs/embassy.git", default-features = false, features = [
+embassy-usb = { version = "0.7.0", git = "https://github.com/embassy-rs/embassy.git", default-features = false, features = [
     "device",
-    "class-midi",
     "defmt",
 ] }
 embassy-futures = { version = "0.1.2", git = "https://github.com/embassy-rs/embassy.git" }
@@ -74,3 +73,20 @@ lto = true
 incremental = false
 codegen-units = 1
 debug = true
+
+[patch."https://github.com/embassy-rs/embassy.git"]
+#embassy-stm32 = { path = "../../embassy/embassy-stm32" }
+#embassy-sync = { path = "../../embassy/embassy-sync" }
+#embassy-executor = { path = "../../embassy/embassy-executor" }
+#embassy-time = { path = "../../embassy/embassy-time" }
+#embassy-usb = { path = "../../embassy/embassy-usb" }
+#embassy-futures = { path = "../../embassy/embassy-futures" }
+#embassy-usb-synopsys-otg = { path = "../../embassy/embassy-usb-synopsys-otg" }
+
+embassy-stm32 = { git = "https://github.com/jgraef/embassy.git", branch = "switch/input_capture_dma_word_size" }
+embassy-sync = { git = "https://github.com/jgraef/embassy.git", branch = "switch/input_capture_dma_word_size" }
+embassy-executor = { git = "https://github.com/jgraef/embassy.git", branch = "switch/input_capture_dma_word_size" }
+embassy-time = { git = "https://github.com/jgraef/embassy.git", branch = "switch/input_capture_dma_word_size" }
+embassy-usb = { git = "https://github.com/jgraef/embassy.git", branch = "switch/input_capture_dma_word_size" }
+embassy-futures = { git = "https://github.com/jgraef/embassy.git", branch = "switch/input_capture_dma_word_size" }
+embassy-usb-synopsys-otg = { git = "https://github.com/jgraef/embassy.git", branch = "switch/input_capture_dma_word_size" }

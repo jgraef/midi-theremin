@@ -1,5 +1,6 @@
 #![no_std]
 #![no_main]
+#![allow(async_fn_in_trait)]
 
 pub mod channel;
 
@@ -20,7 +21,6 @@ use embassy_stm32::{
         Output,
         Speed,
     },
-    rcc::mux::Clk48sel,
     time::Hertz,
 };
 use embassy_time::Timer;
@@ -91,7 +91,7 @@ async fn main(spawner: Spawner) {
         config.rcc.sys = Sysclk::Pll1P;
 
         // use PLL Q as 48 MHz clock
-        config.rcc.mux.clk48sel = Clk48sel::Pll1Q;
+        //config.rcc.mux.clk48sel = Clk48sel::Pll1Q;
     }
 
     let peripherals = embassy_stm32::init(config);
@@ -109,6 +109,19 @@ async fn main(spawner: Spawner) {
         sender.clone(),
     )));
 
+    // frequency detectors
+    let detect = frequency_counter::spawn(
+        spawner,
+        frequency_counter::Peripherals {
+            TIM2: peripherals.TIM2,
+            TIM5: peripherals.TIM5,
+            DMA1_CH4: peripherals.DMA1_CH4,
+            DMA1_CH5: peripherals.DMA1_CH5,
+            PA1: peripherals.PA1,
+            PA5: peripherals.PA5,
+        },
+    );
+
     // theremin
     spawner.spawn(unwrap!(theremin::run(
         theremin::Peripherals {
@@ -116,16 +129,13 @@ async fn main(spawner: Spawner) {
             PB8: peripherals.PB8,
             TIM11: peripherals.TIM11,
             PB9: peripherals.PB9,
-            TIM2: peripherals.TIM2,
-            PA1: peripherals.PA1,
-            TIM5: peripherals.TIM5,
-            PA5: peripherals.PA5,
             TIM3: peripherals.TIM3,
             PA6: peripherals.PA6,
             PA7: peripherals.PA7,
             PB0: peripherals.PB0,
             PB1: peripherals.PB1
         },
+        detect,
         receiver
     )));
 

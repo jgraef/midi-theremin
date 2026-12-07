@@ -3556,9 +3556,9 @@
 		)
 		(uuid "2c8f61c5-25c7-4347-a802-2dddc2ee5945")
 	)
-	(text "TIM5"
+	(text "TIM5/CH2"
 		(exclude_from_sim no)
-		(at 172.72 86.36 0)
+		(at 167.64 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3567,9 +3567,9 @@
 		)
 		(uuid "6433274b-b943-4239-8eda-c5386b2be542")
 	)
-	(text "TIM2"
+	(text "TIM2/CH1"
 		(exclude_from_sim no)
-		(at 172.72 96.52 0)
+		(at 167.64 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3793,6 +3793,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 83.82) (xy 62.23 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04f62634-3c94-4b79-87f2-c380182f822c")
+	)
+	(wire
+		(pts
 			(xy 55.88 166.37) (xy 62.23 166.37)
 		)
 		(stroke
@@ -3933,6 +3943,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 162.56) (xy 87.63 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2edbf636-3ee3-46a5-9d1e-8845cbb359bf")
+	)
+	(wire
+		(pts
 			(xy 236.22 96.52) (xy 236.22 142.24)
 		)
 		(stroke
@@ -3940,6 +3960,16 @@
 			(type default)
 		)
 		(uuid "324c31df-7483-4a3d-9a06-b194fcb2b6a1")
+	)
+	(wire
+		(pts
+			(xy 87.63 153.67) (xy 87.63 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ad5e9e4-3280-4219-a61f-0e221748497a")
 	)
 	(wire
 		(pts
@@ -4210,6 +4240,16 @@
 			(type default)
 		)
 		(uuid "7afcefa4-ee89-4dfe-8a6a-5d5427310bcb")
+	)
+	(wire
+		(pts
+			(xy 87.63 76.2) (xy 87.63 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c5e651e-231d-42c3-a9fb-c5d8e78aadc4")
 	)
 	(wire
 		(pts
@@ -4553,6 +4593,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 85.09) (xy 87.63 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd0d92e7-c0d1-4a90-9fde-6a85774c0a15")
+	)
+	(wire
+		(pts
 			(xy 363.22 224.79) (xy 365.76 224.79)
 		)
 		(stroke
@@ -4693,16 +4743,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 83.82) (xy 62.23 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea3f619f-5e9d-4a04-b4fa-c0a7b7df1cde")
-	)
-	(wire
-		(pts
 			(xy 38.1 90.17) (xy 38.1 83.82)
 		)
 		(stroke
@@ -4822,7 +4862,7 @@
 		(uuid "53efe030-1db9-41e0-8cac-afcaa3243f79")
 	)
 	(label "VOLUME_DETECT"
-		(at 171.45 96.52 180)
+		(at 166.37 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4842,7 +4882,7 @@
 		(uuid "78505250-18ef-477e-9cf9-2b95ca5e1743")
 	)
 	(label "PITCH_DETECT"
-		(at 171.45 86.36 180)
+		(at 166.37 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5751,43 +5791,43 @@
 			)
 		)
 		(pin "11"
-			(uuid "28e8c812-f5ec-42df-8df4-8625f89ef917")
+			(uuid "28e8c812-f5ec-42df-8df4-8625f89ef918")
 		)
 		(pin "6"
-			(uuid "338d4b94-501a-47fd-81a9-df07eddc3837")
+			(uuid "338d4b94-501a-47fd-81a9-df07eddc3838")
 		)
 		(pin "8"
-			(uuid "b1297bfd-cf10-4421-a79e-ec2064724fce")
+			(uuid "b1297bfd-cf10-4421-a79e-ec2064724fcf")
 		)
 		(pin "5"
-			(uuid "1cd3bc8f-3149-4279-9e34-422b8d5c645a")
+			(uuid "1cd3bc8f-3149-4279-9e34-422b8d5c645b")
 		)
 		(pin "13"
-			(uuid "638de993-a2e2-44be-8e54-43325f0d6a77")
+			(uuid "638de993-a2e2-44be-8e54-43325f0d6a78")
 		)
 		(pin "12"
-			(uuid "695dc700-fff2-4a90-85c7-071defaa57d0")
+			(uuid "695dc700-fff2-4a90-85c7-071defaa57d1")
 		)
 		(pin "14"
-			(uuid "2f93705b-393c-4880-a5d8-ea0fd8c420a7")
+			(uuid "2f93705b-393c-4880-a5d8-ea0fd8c420a8")
 		)
 		(pin "1"
 			(uuid "3e5ca5ae-34f2-4294-8d89-a8a16e428f10")
 		)
 		(pin "10"
-			(uuid "fc0932e5-ad77-4f56-91fd-6ddf56d23d29")
+			(uuid "fc0932e5-ad77-4f56-91fd-6ddf56d23d2a")
 		)
 		(pin "7"
-			(uuid "dea15d47-8f24-41d3-ad8d-23439456c518")
+			(uuid "dea15d47-8f24-41d3-ad8d-23439456c519")
 		)
 		(pin "9"
-			(uuid "af94a4eb-a905-4ef4-92ce-00902a34e4a5")
+			(uuid "af94a4eb-a905-4ef4-92ce-00902a34e4a6")
 		)
 		(pin "2"
 			(uuid "2caebe50-13f0-4874-ad7c-52097bb9e054")
 		)
 		(pin "4"
-			(uuid "06d2e543-6467-493d-8d87-5346c633c6ca")
+			(uuid "06d2e543-6467-493d-8d87-5346c633c6cb")
 		)
 		(pin "3"
 			(uuid "a52753b2-fc71-4fd7-a5e7-e3719f8747cc")
@@ -6325,43 +6365,43 @@
 			)
 		)
 		(pin "11"
-			(uuid "28e8c812-f5ec-42df-8df4-8625f89ef917")
+			(uuid "28e8c812-f5ec-42df-8df4-8625f89ef919")
 		)
 		(pin "6"
-			(uuid "338d4b94-501a-47fd-81a9-df07eddc3837")
+			(uuid "338d4b94-501a-47fd-81a9-df07eddc3839")
 		)
 		(pin "8"
-			(uuid "b1297bfd-cf10-4421-a79e-ec2064724fce")
+			(uuid "b1297bfd-cf10-4421-a79e-ec2064724fd0")
 		)
 		(pin "5"
-			(uuid "1cd3bc8f-3149-4279-9e34-422b8d5c645a")
+			(uuid "1cd3bc8f-3149-4279-9e34-422b8d5c645c")
 		)
 		(pin "13"
-			(uuid "638de993-a2e2-44be-8e54-43325f0d6a77")
+			(uuid "638de993-a2e2-44be-8e54-43325f0d6a79")
 		)
 		(pin "12"
-			(uuid "695dc700-fff2-4a90-85c7-071defaa57d0")
+			(uuid "695dc700-fff2-4a90-85c7-071defaa57d2")
 		)
 		(pin "14"
-			(uuid "2f93705b-393c-4880-a5d8-ea0fd8c420a7")
+			(uuid "2f93705b-393c-4880-a5d8-ea0fd8c420a9")
 		)
 		(pin "1"
 			(uuid "ea9453b9-8a57-4832-8c68-c94a68d91527")
 		)
 		(pin "10"
-			(uuid "fc0932e5-ad77-4f56-91fd-6ddf56d23d29")
+			(uuid "fc0932e5-ad77-4f56-91fd-6ddf56d23d2b")
 		)
 		(pin "7"
-			(uuid "dea15d47-8f24-41d3-ad8d-23439456c518")
+			(uuid "dea15d47-8f24-41d3-ad8d-23439456c51a")
 		)
 		(pin "9"
-			(uuid "af94a4eb-a905-4ef4-92ce-00902a34e4a5")
+			(uuid "af94a4eb-a905-4ef4-92ce-00902a34e4a7")
 		)
 		(pin "2"
 			(uuid "c3e1fba8-9767-467b-8a53-bfac9297af91")
 		)
 		(pin "4"
-			(uuid "06d2e543-6467-493d-8d87-5346c633c6ca")
+			(uuid "06d2e543-6467-493d-8d87-5346c633c6cc")
 		)
 		(pin "3"
 			(uuid "3edcdbcf-6460-4b41-abb9-cf85e53e0cd3")
@@ -7362,46 +7402,46 @@
 			)
 		)
 		(pin "14"
-			(uuid "45e219bc-ed6f-4258-bfb7-68e829727f9e")
+			(uuid "45e219bc-ed6f-4258-bfb7-68e829727f9f")
 		)
 		(pin "7"
-			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e97537e")
+			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e97537f")
 		)
 		(pin "13"
-			(uuid "e5952a55-1dd9-4827-8732-c95a4c06315d")
+			(uuid "e5952a55-1dd9-4827-8732-c95a4c06315e")
 		)
 		(pin "12"
-			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cc5")
+			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cc6")
 		)
 		(pin "11"
-			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b663")
+			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b664")
 		)
 		(pin "10"
-			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397c9")
+			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397ca")
 		)
 		(pin "9"
-			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d637")
+			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d638")
 		)
 		(pin "8"
-			(uuid "cd410208-502a-411f-8f83-f2177c5d2000")
+			(uuid "cd410208-502a-411f-8f83-f2177c5d2001")
 		)
 		(pin "6"
-			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0a")
+			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0b")
 		)
 		(pin "5"
-			(uuid "52c46909-6672-47d0-a87d-f754893e5897")
+			(uuid "52c46909-6672-47d0-a87d-f754893e5898")
 		)
 		(pin "4"
-			(uuid "e85ba997-50df-4576-8877-eb7fcc74762b")
+			(uuid "e85ba997-50df-4576-8877-eb7fcc74762c")
 		)
 		(pin "3"
-			(uuid "165d7e7b-b9fd-480d-a907-e427adb771fe")
+			(uuid "165d7e7b-b9fd-480d-a907-e427adb771ff")
 		)
 		(pin "2"
-			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4763")
+			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4764")
 		)
 		(pin "1"
-			(uuid "d200a531-1e28-4717-8c29-21e5228d905d")
+			(uuid "d200a531-1e28-4717-8c29-21e5228d905e")
 		)
 		(instances
 			(project "midi-theremin"
@@ -7638,46 +7678,46 @@
 			)
 		)
 		(pin "14"
-			(uuid "45e219bc-ed6f-4258-bfb7-68e829727f9e")
+			(uuid "45e219bc-ed6f-4258-bfb7-68e829727fa0")
 		)
 		(pin "7"
-			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e97537e")
+			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e975380")
 		)
 		(pin "13"
-			(uuid "e5952a55-1dd9-4827-8732-c95a4c06315d")
+			(uuid "e5952a55-1dd9-4827-8732-c95a4c06315f")
 		)
 		(pin "12"
-			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cc5")
+			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cc7")
 		)
 		(pin "11"
-			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b663")
+			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b665")
 		)
 		(pin "10"
-			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397c9")
+			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397cb")
 		)
 		(pin "9"
-			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d637")
+			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d639")
 		)
 		(pin "8"
-			(uuid "cd410208-502a-411f-8f83-f2177c5d2000")
+			(uuid "cd410208-502a-411f-8f83-f2177c5d2002")
 		)
 		(pin "6"
-			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0a")
+			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0c")
 		)
 		(pin "5"
-			(uuid "52c46909-6672-47d0-a87d-f754893e5897")
+			(uuid "52c46909-6672-47d0-a87d-f754893e5899")
 		)
 		(pin "4"
-			(uuid "e85ba997-50df-4576-8877-eb7fcc74762b")
+			(uuid "e85ba997-50df-4576-8877-eb7fcc74762d")
 		)
 		(pin "3"
-			(uuid "165d7e7b-b9fd-480d-a907-e427adb771fe")
+			(uuid "165d7e7b-b9fd-480d-a907-e427adb77200")
 		)
 		(pin "2"
-			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4763")
+			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4765")
 		)
 		(pin "1"
-			(uuid "d200a531-1e28-4717-8c29-21e5228d905d")
+			(uuid "d200a531-1e28-4717-8c29-21e5228d905f")
 		)
 		(instances
 			(project "midi-theremin"
@@ -7832,46 +7872,46 @@
 			)
 		)
 		(pin "14"
-			(uuid "45e219bc-ed6f-4258-bfb7-68e829727f9e")
+			(uuid "45e219bc-ed6f-4258-bfb7-68e829727fa1")
 		)
 		(pin "7"
-			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e97537e")
+			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e975381")
 		)
 		(pin "13"
-			(uuid "e5952a55-1dd9-4827-8732-c95a4c06315d")
+			(uuid "e5952a55-1dd9-4827-8732-c95a4c063160")
 		)
 		(pin "12"
-			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cc5")
+			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cc8")
 		)
 		(pin "11"
-			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b663")
+			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b666")
 		)
 		(pin "10"
-			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397c9")
+			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397cc")
 		)
 		(pin "9"
-			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d637")
+			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d63a")
 		)
 		(pin "8"
-			(uuid "cd410208-502a-411f-8f83-f2177c5d2000")
+			(uuid "cd410208-502a-411f-8f83-f2177c5d2003")
 		)
 		(pin "6"
-			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0a")
+			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0d")
 		)
 		(pin "5"
-			(uuid "52c46909-6672-47d0-a87d-f754893e5897")
+			(uuid "52c46909-6672-47d0-a87d-f754893e589a")
 		)
 		(pin "4"
-			(uuid "e85ba997-50df-4576-8877-eb7fcc74762b")
+			(uuid "e85ba997-50df-4576-8877-eb7fcc74762e")
 		)
 		(pin "3"
-			(uuid "165d7e7b-b9fd-480d-a907-e427adb771fe")
+			(uuid "165d7e7b-b9fd-480d-a907-e427adb77201")
 		)
 		(pin "2"
-			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4763")
+			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4766")
 		)
 		(pin "1"
-			(uuid "d200a531-1e28-4717-8c29-21e5228d905d")
+			(uuid "d200a531-1e28-4717-8c29-21e5228d9060")
 		)
 		(instances
 			(project "midi-theremin"
@@ -8117,6 +8157,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 87.63 153.67 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7177a95b-b670-4fca-a563-6246ff408a00")
+		(property "Reference" "#PWR019"
+			(at 87.63 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 87.63 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 87.63 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0e739ed-ffd7-4b38-acac-bbf5a409ef8f")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xx:74LS86")
 		(at 279.4 267.97 0)
 		(unit 4)
@@ -8182,46 +8301,46 @@
 			)
 		)
 		(pin "11"
-			(uuid "28e8c812-f5ec-42df-8df4-8625f89ef917")
+			(uuid "28e8c812-f5ec-42df-8df4-8625f89ef91a")
 		)
 		(pin "6"
-			(uuid "338d4b94-501a-47fd-81a9-df07eddc3837")
+			(uuid "338d4b94-501a-47fd-81a9-df07eddc383a")
 		)
 		(pin "8"
-			(uuid "b1297bfd-cf10-4421-a79e-ec2064724fce")
+			(uuid "b1297bfd-cf10-4421-a79e-ec2064724fd1")
 		)
 		(pin "5"
-			(uuid "1cd3bc8f-3149-4279-9e34-422b8d5c645a")
+			(uuid "1cd3bc8f-3149-4279-9e34-422b8d5c645d")
 		)
 		(pin "13"
-			(uuid "638de993-a2e2-44be-8e54-43325f0d6a77")
+			(uuid "638de993-a2e2-44be-8e54-43325f0d6a7a")
 		)
 		(pin "12"
-			(uuid "695dc700-fff2-4a90-85c7-071defaa57d0")
+			(uuid "695dc700-fff2-4a90-85c7-071defaa57d3")
 		)
 		(pin "14"
-			(uuid "2f93705b-393c-4880-a5d8-ea0fd8c420a7")
+			(uuid "2f93705b-393c-4880-a5d8-ea0fd8c420aa")
 		)
 		(pin "1"
-			(uuid "3e5ca5ae-34f2-4294-8d89-a8a16e428f10")
+			(uuid "3e5ca5ae-34f2-4294-8d89-a8a16e428f11")
 		)
 		(pin "10"
-			(uuid "fc0932e5-ad77-4f56-91fd-6ddf56d23d29")
+			(uuid "fc0932e5-ad77-4f56-91fd-6ddf56d23d2c")
 		)
 		(pin "7"
-			(uuid "dea15d47-8f24-41d3-ad8d-23439456c518")
+			(uuid "dea15d47-8f24-41d3-ad8d-23439456c51b")
 		)
 		(pin "9"
-			(uuid "af94a4eb-a905-4ef4-92ce-00902a34e4a5")
+			(uuid "af94a4eb-a905-4ef4-92ce-00902a34e4a8")
 		)
 		(pin "2"
-			(uuid "2caebe50-13f0-4874-ad7c-52097bb9e054")
+			(uuid "2caebe50-13f0-4874-ad7c-52097bb9e055")
 		)
 		(pin "4"
-			(uuid "06d2e543-6467-493d-8d87-5346c633c6ca")
+			(uuid "06d2e543-6467-493d-8d87-5346c633c6cd")
 		)
 		(pin "3"
-			(uuid "a52753b2-fc71-4fd7-a5e7-e3719f8747cc")
+			(uuid "a52753b2-fc71-4fd7-a5e7-e3719f8747cd")
 		)
 		(instances
 			(project "midi-theremin"
@@ -9018,52 +9137,213 @@
 			)
 		)
 		(pin "14"
-			(uuid "45e219bc-ed6f-4258-bfb7-68e829727f9e")
+			(uuid "45e219bc-ed6f-4258-bfb7-68e829727fa2")
 		)
 		(pin "7"
-			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e97537e")
+			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e975382")
 		)
 		(pin "13"
-			(uuid "e5952a55-1dd9-4827-8732-c95a4c06315d")
+			(uuid "e5952a55-1dd9-4827-8732-c95a4c063161")
 		)
 		(pin "12"
-			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cc5")
+			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cc9")
 		)
 		(pin "11"
-			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b663")
+			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b667")
 		)
 		(pin "10"
-			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397c9")
+			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397cd")
 		)
 		(pin "9"
-			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d637")
+			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d63b")
 		)
 		(pin "8"
-			(uuid "cd410208-502a-411f-8f83-f2177c5d2000")
+			(uuid "cd410208-502a-411f-8f83-f2177c5d2004")
 		)
 		(pin "6"
-			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0a")
+			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0e")
 		)
 		(pin "5"
-			(uuid "52c46909-6672-47d0-a87d-f754893e5897")
+			(uuid "52c46909-6672-47d0-a87d-f754893e589b")
 		)
 		(pin "4"
-			(uuid "e85ba997-50df-4576-8877-eb7fcc74762b")
+			(uuid "e85ba997-50df-4576-8877-eb7fcc74762f")
 		)
 		(pin "3"
-			(uuid "165d7e7b-b9fd-480d-a907-e427adb771fe")
+			(uuid "165d7e7b-b9fd-480d-a907-e427adb77202")
 		)
 		(pin "2"
-			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4763")
+			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4767")
 		)
 		(pin "1"
-			(uuid "d200a531-1e28-4717-8c29-21e5228d905d")
+			(uuid "d200a531-1e28-4717-8c29-21e5228d9061")
 		)
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
 					(reference "U2")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 87.63 81.28 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b77dfd25-a766-4319-a127-f646d3429981")
+		(property "Reference" "R9"
+			(at 90.17 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "6.8k"
+			(at 90.17 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 89.408 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 87.63 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46490068-f85d-49e4-89b3-00040adec392")
+		)
+		(pin "2"
+			(uuid "f912eb1d-c852-4e89-9bfb-d70447190b9b")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 87.63 76.2 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bccefff4-f33c-42d0-9dcc-f7f0126fad17")
+		(property "Reference" "#PWR018"
+			(at 87.63 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 87.63 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 87.63 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20ff48fe-dad4-4902-902d-b3205b306fc0")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "#PWR018")
+					(unit 1)
 				)
 			)
 		)
@@ -9615,34 +9895,34 @@
 			)
 		)
 		(pin "14"
-			(uuid "45e219bc-ed6f-4258-bfb7-68e829727f9e")
+			(uuid "45e219bc-ed6f-4258-bfb7-68e829727fa3")
 		)
 		(pin "7"
-			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e97537e")
+			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e975383")
 		)
 		(pin "13"
-			(uuid "e5952a55-1dd9-4827-8732-c95a4c06315d")
+			(uuid "e5952a55-1dd9-4827-8732-c95a4c063162")
 		)
 		(pin "12"
-			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cc5")
+			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cca")
 		)
 		(pin "11"
-			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b663")
+			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b668")
 		)
 		(pin "10"
-			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397c9")
+			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397ce")
 		)
 		(pin "9"
-			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d637")
+			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d63c")
 		)
 		(pin "8"
-			(uuid "cd410208-502a-411f-8f83-f2177c5d2000")
+			(uuid "cd410208-502a-411f-8f83-f2177c5d2005")
 		)
 		(pin "6"
-			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0a")
+			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0f")
 		)
 		(pin "5"
-			(uuid "52c46909-6672-47d0-a87d-f754893e5897")
+			(uuid "52c46909-6672-47d0-a87d-f754893e589c")
 		)
 		(pin "4"
 			(uuid "ff403e11-390f-4896-abde-5d2c14c374e9")
@@ -9651,10 +9931,10 @@
 			(uuid "902d461d-ecc9-401f-8663-74f6194eeb1d")
 		)
 		(pin "2"
-			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4763")
+			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4768")
 		)
 		(pin "1"
-			(uuid "d200a531-1e28-4717-8c29-21e5228d905d")
+			(uuid "d200a531-1e28-4717-8c29-21e5228d9062")
 		)
 		(instances
 			(project "midi-theremin"
@@ -9889,46 +10169,46 @@
 			)
 		)
 		(pin "11"
-			(uuid "28e8c812-f5ec-42df-8df4-8625f89ef917")
+			(uuid "28e8c812-f5ec-42df-8df4-8625f89ef91b")
 		)
 		(pin "6"
-			(uuid "338d4b94-501a-47fd-81a9-df07eddc3837")
+			(uuid "338d4b94-501a-47fd-81a9-df07eddc383b")
 		)
 		(pin "8"
-			(uuid "b1297bfd-cf10-4421-a79e-ec2064724fce")
+			(uuid "b1297bfd-cf10-4421-a79e-ec2064724fd2")
 		)
 		(pin "5"
-			(uuid "1cd3bc8f-3149-4279-9e34-422b8d5c645a")
+			(uuid "1cd3bc8f-3149-4279-9e34-422b8d5c645e")
 		)
 		(pin "13"
-			(uuid "638de993-a2e2-44be-8e54-43325f0d6a77")
+			(uuid "638de993-a2e2-44be-8e54-43325f0d6a7b")
 		)
 		(pin "12"
-			(uuid "695dc700-fff2-4a90-85c7-071defaa57d0")
+			(uuid "695dc700-fff2-4a90-85c7-071defaa57d4")
 		)
 		(pin "14"
-			(uuid "2f93705b-393c-4880-a5d8-ea0fd8c420a7")
+			(uuid "2f93705b-393c-4880-a5d8-ea0fd8c420ab")
 		)
 		(pin "1"
-			(uuid "3e5ca5ae-34f2-4294-8d89-a8a16e428f10")
+			(uuid "3e5ca5ae-34f2-4294-8d89-a8a16e428f12")
 		)
 		(pin "10"
-			(uuid "fc0932e5-ad77-4f56-91fd-6ddf56d23d29")
+			(uuid "fc0932e5-ad77-4f56-91fd-6ddf56d23d2d")
 		)
 		(pin "7"
-			(uuid "dea15d47-8f24-41d3-ad8d-23439456c518")
+			(uuid "dea15d47-8f24-41d3-ad8d-23439456c51c")
 		)
 		(pin "9"
-			(uuid "af94a4eb-a905-4ef4-92ce-00902a34e4a5")
+			(uuid "af94a4eb-a905-4ef4-92ce-00902a34e4a9")
 		)
 		(pin "2"
-			(uuid "2caebe50-13f0-4874-ad7c-52097bb9e054")
+			(uuid "2caebe50-13f0-4874-ad7c-52097bb9e056")
 		)
 		(pin "4"
-			(uuid "06d2e543-6467-493d-8d87-5346c633c6ca")
+			(uuid "06d2e543-6467-493d-8d87-5346c633c6ce")
 		)
 		(pin "3"
-			(uuid "a52753b2-fc71-4fd7-a5e7-e3719f8747cc")
+			(uuid "a52753b2-fc71-4fd7-a5e7-e3719f8747ce")
 		)
 		(instances
 			(project "midi-theremin"
@@ -10085,40 +10365,40 @@
 			)
 		)
 		(pin "14"
-			(uuid "45e219bc-ed6f-4258-bfb7-68e829727f9f")
+			(uuid "45e219bc-ed6f-4258-bfb7-68e829727fa4")
 		)
 		(pin "7"
-			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e97537f")
+			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e975384")
 		)
 		(pin "13"
-			(uuid "e5952a55-1dd9-4827-8732-c95a4c06315e")
+			(uuid "e5952a55-1dd9-4827-8732-c95a4c063163")
 		)
 		(pin "12"
-			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3cc6")
+			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3ccb")
 		)
 		(pin "11"
-			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b664")
+			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b669")
 		)
 		(pin "10"
-			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397ca")
+			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397cf")
 		)
 		(pin "9"
-			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d638")
+			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d63d")
 		)
 		(pin "8"
-			(uuid "cd410208-502a-411f-8f83-f2177c5d2001")
+			(uuid "cd410208-502a-411f-8f83-f2177c5d2006")
 		)
 		(pin "6"
-			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d0b")
+			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d10")
 		)
 		(pin "5"
-			(uuid "52c46909-6672-47d0-a87d-f754893e5898")
+			(uuid "52c46909-6672-47d0-a87d-f754893e589d")
 		)
 		(pin "4"
-			(uuid "e85ba997-50df-4576-8877-eb7fcc74762c")
+			(uuid "e85ba997-50df-4576-8877-eb7fcc747630")
 		)
 		(pin "3"
-			(uuid "165d7e7b-b9fd-480d-a907-e427adb771ff")
+			(uuid "165d7e7b-b9fd-480d-a907-e427adb77203")
 		)
 		(pin "2"
 			(uuid "ad815bf0-1fec-45d6-801b-5bfc6f20df4a")
@@ -10374,6 +10654,88 @@
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
 					(reference "R43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 87.63 158.75 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f2b68db2-bfb8-43f0-8bae-977c4162719c")
+		(property "Reference" "R10"
+			(at 90.17 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "6.8k"
+			(at 90.17 160.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 89.408 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 87.63 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a1807411-3682-4025-a48f-572b32eda19d")
+		)
+		(pin "2"
+			(uuid "e63a6bc2-1f00-4986-b135-1a4b96b02106")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "R10")
 					(unit 1)
 				)
 			)
