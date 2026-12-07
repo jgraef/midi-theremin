@@ -39,7 +39,6 @@ use embassy_time::{
     Duration,
     Ticker,
 };
-use embedded_hal::Pwm;
 
 use crate::{
     channel::{
