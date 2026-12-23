@@ -4,7 +4,7 @@ pub use protocol::{
 };
 
 pub const MANUFACTURER_NAME: &'static str = "switch";
-pub const PRODUCT_NAME: &'static str = "SpookyWave";
+pub const PRODUCT_NAME: &'static str = "ThereMIDI";
 
 pub const DEVICE_INTERFACE_GUIDS: &[&str] = &["{6D39F0D2-9A44-4ACA-9AA9-CFF9AAC7A0AD}"];
 

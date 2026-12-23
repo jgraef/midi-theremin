@@ -20,11 +20,9 @@ impl Interpolation {
         Self::Lerp { min, max }
     }
 
-    pub fn interpolate(&self, value: u32) -> f32 {
+    pub fn interpolate(&self, value: f32) -> f32 {
         match self {
-            Interpolation::Lerp { min, max } => {
-                ((value as f32 - *min) / (*max - *min)).clamp(0.0, 1.0)
-            }
+            Interpolation::Lerp { min, max } => ((value - *min) / (*max - *min)).clamp(0.0, 1.0),
         }
     }
 }

@@ -77,11 +77,11 @@ impl Detector {
 
 #[derive(Clone, Copy, Format, Default)]
 pub struct Detection {
-    pub left: Option<u32>,
-    pub right: Option<u32>,
+    pub left: Option<f32>,
+    pub right: Option<f32>,
 }
 
-pub const DETECTOR_FREQUENCY: Hertz = Hertz(8_000_000);
+pub const DETECTOR_FREQUENCY: Hertz = Hertz(14_000_000);
 const DETECTOR_PULL: Pull = Pull::Down;
 const MAX_RECEIVERS: usize = 1;
 
@@ -149,7 +149,7 @@ async fn run_detect<'d, T, C, D>(
     mut detect: FrequencyCounter<'d, T, C, D>,
     sender: watch::Sender<'static, NoopRawMutex, Detection, MAX_RECEIVERS>,
     irq: impl Binding<D::Interrupt, dma::InterruptHandler<D>>,
-    update: impl Fn(&mut Detection, u32),
+    update: impl Fn(&mut Detection, f32),
 ) where
     T: GeneralInstance4Channel<Word = u32>,
     C: InputChannel,
@@ -165,7 +165,7 @@ async fn run_detect<'d, T, C, D>(
 
             sender.send_modify(|measurement| {
                 let measurement = measurement.get_or_insert_default();
-                update(measurement, value);
+                update(measurement, DETECTOR_FREQUENCY.0 as f32 / value as f32);
             });
         }
     }
@@ -193,7 +193,6 @@ where
         timer: Peri<'d, T>,
         dma: Peri<'d, D>,
         pin: Peri<'d, impl TimerPin<T, C>>,
-
         irqs: impl Binding<T::CaptureCompareInterrupt, CaptureCompareInterruptHandler<T>> + 'd,
         pull: Pull,
         timer_frequency: Hertz,

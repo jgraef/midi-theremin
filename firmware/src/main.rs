@@ -67,10 +67,10 @@ async fn main(spawner: Spawner) {
 
     let calibration = Config {
         left_mixer_frequency: Hertz(478_000),
-        left_value_range: Interpolation::lerp(6000.0, 1000.0),
+        left_value_range: Interpolation::lerp(250.0, 5000.0),
         right_mixer_frequency: Hertz(374_000),
-        right_value_range: Interpolation::lerp(25000.0, 4000.0),
-        handedness: Handedness::VolumeLeft,
+        right_value_range: Interpolation::lerp(250.0, 3000.0),
+        handedness: Handedness::PitchLeft,
     };
 
     // theremin

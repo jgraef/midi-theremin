@@ -32,7 +32,7 @@ enum Command {
 }
 
 const MIDI_OPTIONS: Options = Options {
-    client_name: "SpookyWave Test",
+    client_name: "ThereMIDI Test",
     port_name: "",
 };
 
@@ -68,8 +68,8 @@ pub struct Reactor {
 impl Reactor {
     pub fn new() -> Result<Self, Error> {
         let nano_kontrol = MidiInput::open(NameContains::new("nanoKONTROL2"), MIDI_OPTIONS)?;
-        let theremin_input = MidiInput::open(NameContains::new("SpookyWave"), MIDI_OPTIONS)?;
-        let theremin_output = MidiOutput::open(NameContains::new("SpookyWave"), MIDI_OPTIONS)?;
+        let theremin_input = MidiInput::open(NameContains::new("ThereMIDI"), MIDI_OPTIONS)?;
+        let theremin_output = MidiOutput::open(NameContains::new("ThereMIDI"), MIDI_OPTIONS)?;
 
         Ok(Self {
             nano_kontrol,
