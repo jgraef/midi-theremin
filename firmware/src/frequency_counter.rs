@@ -66,22 +66,22 @@ bind_interrupts!(
 );
 
 pub struct Detector {
-    receiver: watch::Receiver<'static, NoopRawMutex, Measurement, MAX_RECEIVERS>,
+    receiver: watch::Receiver<'static, NoopRawMutex, Detection, MAX_RECEIVERS>,
 }
 
 impl Detector {
-    pub fn read(&mut self) -> Measurement {
+    pub fn read(&mut self) -> Detection {
         self.receiver.try_get().unwrap_or_default()
     }
 }
 
 #[derive(Clone, Copy, Format, Default)]
-pub struct Measurement {
-    pub volume: Option<u32>,
-    pub pitch: Option<u32>,
+pub struct Detection {
+    pub left: Option<u32>,
+    pub right: Option<u32>,
 }
 
-pub const DETECTOR_FREQUENCY: Hertz = Hertz(4_000_000);
+pub const DETECTOR_FREQUENCY: Hertz = Hertz(8_000_000);
 const DETECTOR_PULL: Pull = Pull::Down;
 const MAX_RECEIVERS: usize = 1;
 
@@ -90,19 +90,11 @@ const MAX_RECEIVERS: usize = 1;
 // every 10ms that would be 200 rising edges.
 // but for a tone at e.g. 440Hz it would take 500ms to fill this buffer, so we
 // might want to make this smaller.
-const BUFFER_SIZE: usize = 256;
+const BUFFER_SIZE: usize = 512;
 
 #[must_use]
-pub fn spawn(spawner: Spawner, peripherals: Peripherals) -> Detector {
-    let pitch_detect = FrequencyCounter::new(
-        peripherals.TIM5,
-        peripherals.DMA1_CH4,
-        peripherals.PA1,
-        Irqs,
-        DETECTOR_PULL,
-        DETECTOR_FREQUENCY,
-    );
-    let volume_detect = FrequencyCounter::new(
+pub fn initialize(spawner: Spawner, peripherals: Peripherals) -> Detector {
+    let left_detect = FrequencyCounter::new(
         peripherals.TIM2,
         peripherals.DMA1_CH5,
         peripherals.PA5,
@@ -110,13 +102,21 @@ pub fn spawn(spawner: Spawner, peripherals: Peripherals) -> Detector {
         DETECTOR_PULL,
         DETECTOR_FREQUENCY,
     );
-
-    let channel = unwrap!(
-        singleton!(: watch::Watch::<NoopRawMutex, Measurement, MAX_RECEIVERS> = watch::Watch::<NoopRawMutex, Measurement, MAX_RECEIVERS>::new())
+    let right_detect = FrequencyCounter::new(
+        peripherals.TIM5,
+        peripherals.DMA1_CH4,
+        peripherals.PA1,
+        Irqs,
+        DETECTOR_PULL,
+        DETECTOR_FREQUENCY,
     );
 
-    spawner.spawn(unwrap!(run_volume(volume_detect, channel.sender())));
-    spawner.spawn(unwrap!(run_pitch(pitch_detect, channel.sender())));
+    let channel = unwrap!(
+        singleton!(: watch::Watch::<NoopRawMutex, Detection, MAX_RECEIVERS> = watch::Watch::<NoopRawMutex, Detection, MAX_RECEIVERS>::new())
+    );
+
+    spawner.spawn(unwrap!(run_left(left_detect, channel.sender())));
+    spawner.spawn(unwrap!(run_right(right_detect, channel.sender())));
 
     Detector {
         receiver: unwrap!(channel.receiver()),
@@ -124,43 +124,50 @@ pub fn spawn(spawner: Spawner, peripherals: Peripherals) -> Detector {
 }
 
 #[embassy_executor::task]
-async fn run_volume(
+async fn run_left(
     detect: FrequencyCounter<'static, TIM2, Ch1, DMA1_CH5>,
-    sender: watch::Sender<'static, NoopRawMutex, Measurement, MAX_RECEIVERS>,
+    sender: watch::Sender<'static, NoopRawMutex, Detection, MAX_RECEIVERS>,
 ) {
     run_detect(detect, sender, Irqs, |measurement, value| {
-        measurement.pitch = Some(value);
+        measurement.left = Some(value);
     })
     .await;
 }
 
 #[embassy_executor::task]
-async fn run_pitch(
+async fn run_right(
     detect: FrequencyCounter<'static, TIM5, Ch2, DMA1_CH4>,
-    sender: watch::Sender<'static, NoopRawMutex, Measurement, MAX_RECEIVERS>,
+    sender: watch::Sender<'static, NoopRawMutex, Detection, MAX_RECEIVERS>,
 ) {
     run_detect(detect, sender, Irqs, |measurement, value| {
-        measurement.pitch = Some(value);
+        measurement.right = Some(value);
     })
     .await;
 }
 
 async fn run_detect<'d, T, C, D>(
     mut detect: FrequencyCounter<'d, T, C, D>,
-    sender: watch::Sender<'static, NoopRawMutex, Measurement, MAX_RECEIVERS>,
+    sender: watch::Sender<'static, NoopRawMutex, Detection, MAX_RECEIVERS>,
     irq: impl Binding<D::Interrupt, dma::InterruptHandler<D>>,
-    update: impl Fn(&mut Measurement, u32),
+    update: impl Fn(&mut Detection, u32),
 ) where
     T: GeneralInstance4Channel<Word = u32>,
     C: InputChannel,
     D: Dma<T, C>,
 {
+    let mut current = detect.read(irq).await;
+
     loop {
         let value = detect.read(irq).await;
-        sender.send_modify(|measurement| {
-            let measurement = measurement.get_or_insert_default();
-            update(measurement, value);
-        });
+
+        if value != current {
+            current = value;
+
+            sender.send_modify(|measurement| {
+                let measurement = measurement.get_or_insert_default();
+                update(measurement, value);
+            });
+        }
     }
 }
 

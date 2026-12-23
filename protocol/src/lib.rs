@@ -23,6 +23,7 @@ pub struct Message<C = Command> {
 pub enum Command {
     Reset,
     Ping,
+    Tune,
     EnableReferenceOscillator {
         oscillator: Oscillator,
         enable: bool,
@@ -35,21 +36,13 @@ pub enum Command {
         oscillator: Oscillator,
         duty_cycle: DutyCycle,
     },
-    SetOscillatorNull {
-        oscillator: Oscillator,
-        frequency_offset: DutyCycle,
-    },
-    SetOutput {
-        oscillator: Oscillator,
-        value: DutyCycle,
-    },
 }
 
 #[derive(Clone, Copy, Debug, Serialize, Deserialize)]
 #[cfg_attr(feature = "defmt", derive(defmt::Format))]
 pub enum Oscillator {
-    Volume,
-    Pitch,
+    Left,
+    Right,
 }
 
 #[derive(Clone, Copy, Debug, Serialize, Deserialize)]

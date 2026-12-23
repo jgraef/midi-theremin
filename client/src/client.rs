@@ -147,25 +147,4 @@ impl Client {
         })
         .await
     }
-
-    pub async fn set_reference_oscillator_null(
-        &mut self,
-        oscillator: Oscillator,
-        frequency_offset: DutyCycle,
-    ) -> Result<(), Error> {
-        self.send_command(&protocol::Command::SetOscillatorNull {
-            oscillator,
-            frequency_offset,
-        })
-        .await
-    }
-
-    pub async fn set_output(
-        &mut self,
-        oscillator: Oscillator,
-        value: DutyCycle,
-    ) -> Result<(), Error> {
-        self.send_command(&protocol::Command::SetOutput { oscillator, value })
-            .await
-    }
 }

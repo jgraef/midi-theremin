@@ -26,6 +26,7 @@ where
     T: GeneralInstance4Channel,
 {
     pwm: SimplePwm<'d, T>,
+    clock_frequency: Hertz,
     _phantom: PhantomData<P>,
 }
 
@@ -49,6 +50,12 @@ where
             CountingMode::EdgeAlignedUp,
         );
 
+        // todo: unfortunately the clock frequency of the timer is private. we
+        // know its 84kHz, but if we want to make this work with other clock
+        // configurations, we need to either make a PR to expose this in
+        // `SimplePwm`, or implement our oscillator with the lowlevel API.
+        let clock_frequency = Hertz(84_000_000);
+
         defmt::debug!("oscillator max duty cycle: {=u32}", pwm.max_duty_cycle());
 
         {
@@ -59,8 +66,13 @@ where
 
         Self {
             pwm,
+            clock_frequency,
             _phantom: PhantomData,
         }
+    }
+
+    pub fn clock_frequency(&self) -> Hertz {
+        self.clock_frequency
     }
 
     fn channel(&mut self) -> SimplePwmChannel<'_, T> {
@@ -77,11 +89,7 @@ where
 
     pub fn set_frequency(&mut self, frequency: Hertz) -> Hertz {
         self.pwm.set_frequency(frequency);
-
-        let actual_frequency = self.pwm.get_frequency();
-        defmt::debug!("actual frequency: {}", actual_frequency);
-
-        actual_frequency
+        self.pwm.get_frequency()
     }
 
     pub fn set_duty_cycle(&mut self, num: u32, denom: u32) {

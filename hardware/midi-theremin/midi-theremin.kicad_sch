@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a")
-	(paper "A3")
+	(paper "A4")
 	(title_block
 		(title "MIDI Theremin")
 		(date "2026-11-17")
@@ -1421,205 +1421,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Audio:AudioJack3"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "AudioJack3"
-				(at 0 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "audio jack receptacle stereo headphones phones TRS connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Jack*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "AudioJack3_0_1"
-				(rectangle
-					(start -5.08 -5.08)
-					(end -6.35 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.905 -2.54) (xy -1.27 -3.175) (xy -0.635 -2.54) (xy -0.635 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0.635 -3.175) (xy 1.27 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.54 3.81)
-					(end -5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 -2.54) (xy -3.175 -3.175) (xy -3.81 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "AudioJack3_1_1"
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "R"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "T"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:Antenna"
 			(pin_numbers
 				(hide yes)
@@ -1902,183 +1703,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Polarized"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_0_1"
-				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "C_Polarized_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2209,249 +1833,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Transistor_BJT:BC548"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "BC548"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "0.1A Ic, 30V Vce, Small Signal NPN Transistor, TO-92"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "NPN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=C 2=B 3=E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NPN Transistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO?92*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BC548_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 2.8194)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BC548_1_1"
-				(polyline
-					(pts
-						(xy 0.635 0.635) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3522,43 +2903,42 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 311.15 114.3)
-		(end 405.765 248.285)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f7fb9893-bf28-4588-9910-ff8960816fd2")
-	)
-	(text "I2C SDA?"
+	(text "Left Oscillator\nf=~460kHz"
 		(exclude_from_sim no)
-		(at 213.614 93.98 0)
+		(at 50.8 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "04bcd72d-b827-433c-8c53-172049dc2abd")
+		(uuid "0e8ce2cc-c158-4b4a-960b-d08670148c85")
 	)
-	(text "I2C SCL?"
+	(text "72kHz lowpass"
 		(exclude_from_sim no)
-		(at 213.868 91.44 0)
+		(at 108.966 33.782 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "2c8f61c5-25c7-4347-a802-2dddc2ee5945")
+		(uuid "38ecfd45-1c9f-4dd6-aa5e-5a31d65acd9f")
+	)
+	(text "Right Oscillator\nf=362kHz"
+		(exclude_from_sim no)
+		(at 51.054 27.686 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "40e96eea-1ee4-4474-954a-911b507f5a6b")
 	)
 	(text "TIM5/CH2"
 		(exclude_from_sim no)
-		(at 167.64 86.36 0)
+		(at 184.15 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3569,7 +2949,7 @@
 	)
 	(text "TIM2/CH1"
 		(exclude_from_sim no)
-		(at 167.64 96.52 0)
+		(at 184.15 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3578,20 +2958,9 @@
 		)
 		(uuid "6f9959fb-2a27-45b8-877e-434bddaa2daf")
 	)
-	(text "TIM3"
+	(text "TIM11/CH1"
 		(exclude_from_sim no)
-		(at 213.614 75.946 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "71059911-9289-4e4c-8f41-51408fe931b3")
-	)
-	(text "TIM11"
-		(exclude_from_sim no)
-		(at 213.36 99.06 0)
+		(at 229.87 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3600,20 +2969,20 @@
 		)
 		(uuid "82f4850e-bdd6-4e3f-888c-06e94641d69d")
 	)
-	(text "TIM3"
+	(text "72kHz lowpass"
 		(exclude_from_sim no)
-		(at 213.614 78.74 0)
+		(at 108.458 112.268 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "953e9974-8d09-4a52-9e41-f16511113dfe")
+		(uuid "a24ef227-fcad-4818-a23f-09961632cc56")
 	)
-	(text "TIM10"
+	(text "TIM10/CH1"
 		(exclude_from_sim no)
-		(at 213.36 96.52 0)
+		(at 229.87 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3622,148 +2991,227 @@
 		)
 		(uuid "a56b14d0-e89f-45e4-a7d1-a74956cc1d07")
 	)
-	(text "TIM3"
-		(exclude_from_sim no)
-		(at 172.72 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c1a80b9e-3148-4842-8a1d-bf39dfcc5a17")
-	)
-	(text "TIM3"
-		(exclude_from_sim no)
-		(at 172.72 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d244f571-3ca9-406f-91f2-8614dba08daa")
-	)
-	(text "Output Amplifier"
-		(exclude_from_sim no)
-		(at 314.706 116.586 0)
-		(effects
-			(font
-				(size 2.5 2.5)
-			)
-			(justify left top)
-		)
-		(uuid "f6597b05-38a4-4350-abb2-ba5c812aa565")
-	)
 	(junction
-		(at 342.9 224.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0282bead-9418-4f60-a50d-d19d41db317a")
-	)
-	(junction
-		(at 195.58 128.27)
+		(at 212.09 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0bbf7ef5-3b0f-4812-9928-dd468ed48f9e")
 	)
 	(junction
-		(at 397.51 201.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0f2aeab8-cdf7-458d-b4bc-6b5aff9789d9")
-	)
-	(junction
-		(at 87.63 163.83)
+		(at 116.84 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "15085c73-be1d-4cb8-b814-0d2592ed4a76")
 	)
 	(junction
-		(at 363.22 195.58)
+		(at 119.38 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "21c88c10-ba2a-4ab4-a3d0-7839d5edbb28")
+		(uuid "19619022-b6db-4ade-af7b-44a74651374d")
 	)
 	(junction
-		(at 194.31 67.31)
+		(at 210.82 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6299cbb0-eebc-4d26-95c6-f1044e8386ff")
 	)
 	(junction
-		(at 55.88 166.37)
+		(at 72.39 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "67b26999-60cd-4271-8b0d-4a19b4d29086")
 	)
 	(junction
-		(at 55.88 83.82)
+		(at 72.39 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "771a10ef-6c16-4a2e-95a6-6b4e4d11b679")
 	)
 	(junction
-		(at 363.22 224.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79550b70-dddf-4868-a5f1-6f1507ac5c40")
-	)
-	(junction
-		(at 87.63 86.36)
+		(at 116.84 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ca45fb1-8263-4f21-a94c-d9304d70fc54")
 	)
 	(junction
-		(at 373.38 209.55)
+		(at 144.78 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "881a2964-91cf-43b6-a979-3a2d63f7e4c5")
+		(uuid "a0ed4e10-963c-45ac-99f1-3ca9485aad76")
 	)
 	(junction
-		(at 38.1 83.82)
+		(at 54.61 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c3d45c75-1a00-4466-8c1f-bc1e0d77e5c1")
 	)
 	(junction
-		(at 38.1 90.17)
+		(at 54.61 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4a8ca7b-8b4d-4bca-b16e-d425a35aa790")
 	)
 	(junction
-		(at 38.1 166.37)
+		(at 54.61 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c972b1ad-b66e-4aed-bc78-a1d151addac9")
 	)
 	(junction
-		(at 351.79 201.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e1cfe738-c8fe-477a-a6a2-cc11ae70c8ef")
-	)
-	(junction
-		(at 38.1 172.72)
+		(at 54.61 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fabda249-c21e-4ebe-9e48-e771f566b35b")
 	)
+	(no_connect
+		(at 135.89 177.8)
+		(uuid "016f1b97-56e8-4ebf-84e4-3a52b154458c")
+	)
+	(no_connect
+		(at 228.6 55.88)
+		(uuid "033274a7-a3c0-46e5-a953-a34e64cbd5b1")
+	)
+	(no_connect
+		(at 218.44 30.48)
+		(uuid "04c4766c-46ae-4719-a30d-9005b4174b14")
+	)
+	(no_connect
+		(at 228.6 73.66)
+		(uuid "098cf8e0-b57a-4986-854d-31e3f749051b")
+	)
+	(no_connect
+		(at 228.6 63.5)
+		(uuid "100ae271-cdc2-4c11-9e8e-5489d48dbcc2")
+	)
+	(no_connect
+		(at 213.36 30.48)
+		(uuid "128b2cf1-92b0-43c3-9dfe-227f0662c54d")
+	)
+	(no_connect
+		(at 195.58 40.64)
+		(uuid "1ba9d430-24a7-48c0-8763-88b519027cc4")
+	)
+	(no_connect
+		(at 228.6 53.34)
+		(uuid "2fe76264-a4bb-40be-a956-f9bc7b0ac304")
+	)
+	(no_connect
+		(at 228.6 45.72)
+		(uuid "4923ef36-15af-4339-adba-94898953f938")
+	)
+	(no_connect
+		(at 228.6 50.8)
+		(uuid "4d55870e-1781-4733-a960-56d1b3998f80")
+	)
+	(no_connect
+		(at 228.6 48.26)
+		(uuid "555f501f-fbe2-4a85-9a3f-8ec634db5cf1")
+	)
+	(no_connect
+		(at 195.58 55.88)
+		(uuid "5b02cf26-e909-48bd-91b4-a40b6658a873")
+	)
+	(no_connect
+		(at 228.6 40.64)
+		(uuid "5f3f44e2-8507-4f84-b53b-e11a1592fe39")
+	)
+	(no_connect
+		(at 161.29 177.8)
+		(uuid "67b2810f-1828-4d47-871a-7e70fbdaf6f0")
+	)
+	(no_connect
+		(at 208.28 30.48)
+		(uuid "6f9602e9-4b28-4093-8814-0c357855f0ae")
+	)
+	(no_connect
+		(at 195.58 63.5)
+		(uuid "79661939-20f7-4035-ad62-dda9fc59be9f")
+	)
+	(no_connect
+		(at 195.58 71.12)
+		(uuid "796ff169-83ee-4e9a-855e-c68896959b93")
+	)
+	(no_connect
+		(at 228.6 68.58)
+		(uuid "7c1412a0-fe7a-4e4e-bb26-9e8f818b3114")
+	)
+	(no_connect
+		(at 195.58 50.8)
+		(uuid "7caf4210-f5e1-44a8-9b8e-0cff5187f4d8")
+	)
+	(no_connect
+		(at 228.6 43.18)
+		(uuid "8dd4df8e-9e67-47df-8d8b-cb6635631f59")
+	)
+	(no_connect
+		(at 195.58 78.74)
+		(uuid "8e381975-0c39-4773-b832-4cbd60af4d71")
+	)
+	(no_connect
+		(at 228.6 81.28)
+		(uuid "92f9e367-7ac3-4af6-9c7b-5fc412954eeb")
+	)
+	(no_connect
+		(at 228.6 76.2)
+		(uuid "aca49add-a36d-42cb-b8cd-f22aeacb9cb2")
+	)
+	(no_connect
+		(at 228.6 66.04)
+		(uuid "af11e2f3-1dd1-4f5a-b413-1f6700e4f865")
+	)
+	(no_connect
+		(at 195.58 73.66)
+		(uuid "bf2be9ee-63c6-43c5-94aa-b7bfc6214635")
+	)
+	(no_connect
+		(at 195.58 60.96)
+		(uuid "d0c09a19-3985-4419-9a33-6d5b65b2435f")
+	)
+	(no_connect
+		(at 195.58 53.34)
+		(uuid "d116b86c-b687-4851-9b0b-e7c784f86a4c")
+	)
+	(no_connect
+		(at 195.58 66.04)
+		(uuid "d2719e49-d8ff-47c2-afcc-d6add3db11ca")
+	)
+	(no_connect
+		(at 195.58 45.72)
+		(uuid "d489a54f-ca3d-45e7-b060-ec77db71a1b8")
+	)
+	(no_connect
+		(at 195.58 68.58)
+		(uuid "d794e5a5-b472-42c6-98eb-96ab228649e7")
+	)
+	(no_connect
+		(at 228.6 38.1)
+		(uuid "d9f75ccb-cc81-42bf-a838-b465e6da84a9")
+	)
+	(no_connect
+		(at 228.6 78.74)
+		(uuid "e8b00fcc-9e3d-480a-a73a-c501b8a8a7a5")
+	)
+	(no_connect
+		(at 228.6 71.12)
+		(uuid "eae3c143-e7ca-413e-a2a2-0e1c6be3e7ff")
+	)
+	(no_connect
+		(at 195.58 76.2)
+		(uuid "f65ca11d-3f63-4b57-9748-b488eca074f2")
+	)
 	(wire
 		(pts
-			(xy 212.09 76.2) (xy 233.68 76.2)
+			(xy 119.38 181.61) (xy 119.38 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0119dd05-016d-4f4b-bd20-706e9a729182")
+		(uuid "0141e321-9fa1-4eda-bb6c-3354f531e392")
 	)
 	(wire
 		(pts
-			(xy 86.36 86.36) (xy 87.63 86.36)
+			(xy 115.57 48.26) (xy 116.84 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3773,7 +3221,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 172.72) (xy 41.91 172.72)
+			(xy 54.61 134.62) (xy 58.42 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3783,7 +3231,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 90.17) (xy 55.88 90.17)
+			(xy 66.04 52.07) (xy 72.39 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3793,7 +3241,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 83.82) (xy 62.23 83.82)
+			(xy 72.39 45.72) (xy 73.66 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3803,7 +3251,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 166.37) (xy 62.23 166.37)
+			(xy 72.39 128.27) (xy 73.66 128.27)
 		)
 		(stroke
 			(width 0)
@@ -3813,17 +3261,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 93.98) (xy 223.52 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05783a14-c9c4-45b3-9c0b-3af23f46aab7")
-	)
-	(wire
-		(pts
-			(xy 195.58 128.27) (xy 195.58 127)
+			(xy 212.09 90.17) (xy 212.09 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3833,7 +3271,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 66.04) (xy 194.31 68.58)
+			(xy 210.82 27.94) (xy 210.82 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3843,7 +3281,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 163.83) (xy 110.49 163.83)
+			(xy 138.43 125.73) (xy 160.02 125.73)
 		)
 		(stroke
 			(width 0)
@@ -3853,7 +3291,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 163.83) (xy 38.1 166.37)
+			(xy 54.61 125.73) (xy 54.61 128.27)
 		)
 		(stroke
 			(width 0)
@@ -3863,7 +3301,7 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 21.59) (xy 346.71 22.86)
+			(xy 214.63 123.19) (xy 214.63 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3873,7 +3311,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 172.72) (xy 55.88 166.37)
+			(xy 72.39 134.62) (xy 72.39 128.27)
 		)
 		(stroke
 			(width 0)
@@ -3883,17 +3321,7 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 194.31) (xy 363.22 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16568c60-72d6-4d96-83b6-b40211be50c6")
-	)
-	(wire
-		(pts
-			(xy 87.63 86.36) (xy 93.98 86.36)
+			(xy 116.84 48.26) (xy 123.19 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3903,57 +3331,17 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 207.01) (xy 363.22 209.55)
+			(xy 144.78 180.34) (xy 146.05 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "18dfc71c-85b7-4b05-8cc4-a11b340ef70b")
+		(uuid "2a9deb80-263a-40e5-8e23-b73d6c03b29f")
 	)
 	(wire
 		(pts
-			(xy 341.63 224.79) (xy 342.9 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a9fcd25-4546-4014-a46d-b2c8541a8b6c")
-	)
-	(wire
-		(pts
-			(xy 373.38 209.55) (xy 384.81 209.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ecf510b-d388-49e5-a186-2f57db070d32")
-	)
-	(wire
-		(pts
-			(xy 397.51 201.93) (xy 397.51 204.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2118f5f4-22da-4b21-93bf-3285a30b16d0")
-	)
-	(wire
-		(pts
-			(xy 87.63 162.56) (xy 87.63 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2edbf636-3ee3-46a5-9d1e-8845cbb359bf")
-	)
-	(wire
-		(pts
-			(xy 236.22 96.52) (xy 236.22 142.24)
+			(xy 252.73 58.42) (xy 252.73 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3963,37 +3351,27 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 153.67) (xy 87.63 154.94)
+			(xy 119.38 180.34) (xy 119.38 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3ad5e9e4-3280-4219-a61f-0e221748497a")
+		(uuid "3e7cab70-011c-48ad-ad11-d9d8aae3a285")
 	)
 	(wire
 		(pts
-			(xy 347.98 201.93) (xy 351.79 201.93)
+			(xy 146.05 175.26) (xy 144.78 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3ff052b3-bc53-452b-b7d2-8786b28c20df")
+		(uuid "3fdb8059-8aec-41f8-9dd0-6065670a1a11")
 	)
 	(wire
 		(pts
-			(xy 384.81 185.42) (xy 384.81 196.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40d08889-ed88-4196-8ba2-1e0fda36df32")
-	)
-	(wire
-		(pts
-			(xy 38.1 91.44) (xy 38.1 90.17)
+			(xy 54.61 53.34) (xy 54.61 52.07)
 		)
 		(stroke
 			(width 0)
@@ -4003,27 +3381,7 @@
 	)
 	(wire
 		(pts
-			(xy 397.51 212.09) (xy 397.51 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "453a8733-9776-4635-bff0-53a4d03a3f40")
-	)
-	(wire
-		(pts
-			(xy 118.11 86.36) (xy 179.07 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47ddf6e7-8114-4f5e-bc1e-b0d76aa05e52")
-	)
-	(wire
-		(pts
-			(xy 38.1 81.28) (xy 38.1 83.82)
+			(xy 54.61 43.18) (xy 54.61 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4033,7 +3391,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 139.7) (xy 60.96 139.7)
+			(xy 250.19 101.6) (xy 88.9 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4043,27 +3401,7 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 209.55) (xy 373.38 209.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "53e3a6c8-1553-4451-aac4-be2a7b0bdadb")
-	)
-	(wire
-		(pts
-			(xy 373.38 209.55) (xy 373.38 219.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a75b247-b9eb-4e40-a3b3-924b57c627ad")
-	)
-	(wire
-		(pts
-			(xy 236.22 142.24) (xy 60.96 142.24)
+			(xy 252.73 104.14) (xy 88.9 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4073,17 +3411,7 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 153.67) (xy 377.19 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ed1bed5-dc64-4bee-96ba-a669d9c6a249")
-	)
-	(wire
-		(pts
-			(xy 38.1 99.06) (xy 38.1 100.33)
+			(xy 54.61 60.96) (xy 54.61 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4093,7 +3421,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 128.27) (xy 200.66 128.27)
+			(xy 212.09 90.17) (xy 217.17 90.17)
 		)
 		(stroke
 			(width 0)
@@ -4103,7 +3431,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 96.52) (xy 120.65 163.83)
+			(xy 160.02 58.42) (xy 160.02 125.73)
 		)
 		(stroke
 			(width 0)
@@ -4113,37 +3441,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 201.93) (xy 340.36 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62d2b87a-eb36-4db9-8b1a-8efc25f0f2a3")
-	)
-	(wire
-		(pts
-			(xy 363.22 236.22) (xy 363.22 237.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67903200-52f3-447b-9ef6-dbae3b195cdd")
-	)
-	(wire
-		(pts
-			(xy 397.51 194.31) (xy 397.51 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67b88650-f4b9-4ee8-890a-8281782d8afb")
-	)
-	(wire
-		(pts
-			(xy 109.22 86.36) (xy 110.49 86.36)
+			(xy 138.43 48.26) (xy 195.58 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4153,27 +3451,17 @@
 	)
 	(wire
 		(pts
-			(xy 397.51 185.42) (xy 397.51 186.69)
+			(xy 88.9 45.72) (xy 90.17 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6cd627ef-c84d-4306-9fa8-4fd62163004a")
+		(uuid "71acdbf8-bded-43b0-93d6-a077c1414384")
 	)
 	(wire
 		(pts
-			(xy 351.79 194.31) (xy 351.79 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7282bd39-093f-4a85-9bb2-3a8e1462d59b")
-	)
-	(wire
-		(pts
-			(xy 38.1 166.37) (xy 39.37 166.37)
+			(xy 54.61 128.27) (xy 55.88 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4183,87 +3471,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 101.6) (xy 179.07 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74eb3b08-5d77-463b-a856-5af4fa8045aa")
-	)
-	(wire
-		(pts
-			(xy 351.79 212.09) (xy 351.79 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76a81d33-d620-4a49-865c-be72ddaef144")
-	)
-	(wire
-		(pts
-			(xy 373.38 172.72) (xy 373.38 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77e1e960-3320-4179-95fb-8fb7d82613a0")
-	)
-	(wire
-		(pts
-			(xy 60.96 160.02) (xy 60.96 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "785a9ab0-3b3d-4bad-9e1a-5533ce33e6bb")
-	)
-	(wire
-		(pts
-			(xy 154.94 99.06) (xy 179.07 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "799ec1ca-cbcf-4d77-b517-e6a657c18c6e")
-	)
-	(wire
-		(pts
-			(xy 212.09 78.74) (xy 233.68 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7afcefa4-ee89-4dfe-8a6a-5d5427310bcb")
-	)
-	(wire
-		(pts
-			(xy 87.63 76.2) (xy 87.63 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c5e651e-231d-42c3-a9fb-c5d8e78aadc4")
-	)
-	(wire
-		(pts
-			(xy 373.38 158.75) (xy 377.19 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e2eaf03-7665-48ff-8afc-26b973fc0201")
-	)
-	(wire
-		(pts
-			(xy 212.09 96.52) (xy 236.22 96.52)
+			(xy 228.6 58.42) (xy 252.73 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4273,7 +3481,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 163.83) (xy 87.63 163.83)
+			(xy 115.57 125.73) (xy 116.84 125.73)
 		)
 		(stroke
 			(width 0)
@@ -4283,7 +3491,7 @@
 	)
 	(wire
 		(pts
-			(xy 392.43 30.48) (xy 392.43 27.94)
+			(xy 260.35 132.08) (xy 260.35 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4293,7 +3501,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 163.83) (xy 78.74 163.83)
+			(xy 105.41 125.73) (xy 107.95 125.73)
 		)
 		(stroke
 			(width 0)
@@ -4303,17 +3511,7 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 224.79) (xy 363.22 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "868a9151-5d34-4422-8c1c-4288ac5377c3")
-	)
-	(wire
-		(pts
-			(xy 62.23 88.9) (xy 60.96 88.9)
+			(xy 90.17 50.8) (xy 88.9 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4323,27 +3521,17 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 224.79) (xy 363.22 228.6)
+			(xy 119.38 175.26) (xy 120.65 175.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "90a4daaa-f9b8-48ac-a0b5-25c250968a94")
+		(uuid "93c45885-f91c-4e06-9954-ad20cecc9a8d")
 	)
 	(wire
 		(pts
-			(xy 118.11 163.83) (xy 120.65 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91b18556-77d3-496c-b11b-41864c512276")
-	)
-	(wire
-		(pts
-			(xy 38.1 90.17) (xy 41.91 90.17)
+			(xy 54.61 52.07) (xy 58.42 52.07)
 		)
 		(stroke
 			(width 0)
@@ -4353,7 +3541,7 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 48.26) (xy 368.3 49.53)
+			(xy 236.22 149.86) (xy 236.22 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4363,7 +3551,7 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 21.59) (xy 368.3 22.86)
+			(xy 236.22 123.19) (xy 236.22 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4373,7 +3561,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 163.83) (xy 93.98 163.83)
+			(xy 116.84 125.73) (xy 123.19 125.73)
 		)
 		(stroke
 			(width 0)
@@ -4383,7 +3571,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 173.99) (xy 38.1 172.72)
+			(xy 54.61 135.89) (xy 54.61 134.62)
 		)
 		(stroke
 			(width 0)
@@ -4393,17 +3581,7 @@
 	)
 	(wire
 		(pts
-			(xy 334.01 224.79) (xy 306.07 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a18d008e-7b77-40e2-aabc-6985487c3473")
-	)
-	(wire
-		(pts
-			(xy 200.66 128.27) (xy 200.66 127)
+			(xy 217.17 90.17) (xy 217.17 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4413,7 +3591,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 95.25) (xy 87.63 96.52)
+			(xy 116.84 57.15) (xy 116.84 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4423,7 +3601,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 166.37) (xy 54.61 166.37)
+			(xy 72.39 128.27) (xy 71.12 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4433,17 +3611,7 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 158.75) (xy 373.38 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa9d62c3-7c87-4ba4-aeb0-65a338ec61d6")
-	)
-	(wire
-		(pts
-			(xy 62.23 161.29) (xy 60.96 161.29)
+			(xy 90.17 123.19) (xy 88.9 123.19)
 		)
 		(stroke
 			(width 0)
@@ -4453,47 +3621,7 @@
 	)
 	(wire
 		(pts
-			(xy 351.79 201.93) (xy 355.6 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b10fe84d-361e-4cdd-bb07-8561989a4d3e")
-	)
-	(wire
-		(pts
-			(xy 373.38 229.87) (xy 373.38 237.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1a8a557-c11c-446a-a707-97db430365db")
-	)
-	(wire
-		(pts
-			(xy 342.9 236.22) (xy 342.9 237.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2d75435-5de7-46b7-ae61-b4a928a762eb")
-	)
-	(wire
-		(pts
-			(xy 384.81 209.55) (xy 384.81 207.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b604807a-2872-402f-889c-36d42dce944c")
-	)
-	(wire
-		(pts
-			(xy 38.1 172.72) (xy 38.1 166.37)
+			(xy 54.61 134.62) (xy 54.61 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4503,7 +3631,17 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 97.79) (xy 60.96 139.7)
+			(xy 144.78 180.34) (xy 144.78 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b94c4fb8-309d-454c-82d9-0068c9f6a956")
+	)
+	(wire
+		(pts
+			(xy 88.9 50.8) (xy 88.9 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4513,7 +3651,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 181.61) (xy 38.1 182.88)
+			(xy 54.61 143.51) (xy 54.61 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4523,7 +3661,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 86.36) (xy 87.63 87.63)
+			(xy 116.84 48.26) (xy 116.84 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4533,7 +3671,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 128.27) (xy 195.58 129.54)
+			(xy 212.09 90.17) (xy 212.09 91.44)
 		)
 		(stroke
 			(width 0)
@@ -4543,17 +3681,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 91.44) (xy 223.52 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c401316d-65d1-4c0e-bf8b-84257aec6660")
-	)
-	(wire
-		(pts
-			(xy 55.88 83.82) (xy 54.61 83.82)
+			(xy 72.39 45.72) (xy 71.12 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4563,7 +3691,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 172.72) (xy 55.88 172.72)
+			(xy 66.04 134.62) (xy 72.39 134.62)
 		)
 		(stroke
 			(width 0)
@@ -4573,7 +3701,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 90.17) (xy 55.88 83.82)
+			(xy 72.39 52.07) (xy 72.39 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4583,7 +3711,17 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 67.31) (xy 199.39 67.31)
+			(xy 119.38 180.34) (xy 120.65 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccdc2d96-7627-4deb-974b-42f2aaed682c")
+	)
+	(wire
+		(pts
+			(xy 210.82 29.21) (xy 215.9 29.21)
 		)
 		(stroke
 			(width 0)
@@ -4593,27 +3731,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 85.09) (xy 87.63 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd0d92e7-c0d1-4a90-9fde-6a85774c0a15")
-	)
-	(wire
-		(pts
-			(xy 363.22 224.79) (xy 365.76 224.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0973efc-64e8-48ce-bb49-f2d2f8a66ac8")
-	)
-	(wire
-		(pts
-			(xy 77.47 86.36) (xy 78.74 86.36)
+			(xy 105.41 48.26) (xy 107.95 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4623,17 +3741,7 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 195.58) (xy 363.22 196.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3ccaea3-a420-4d0f-bcf0-c91ecce8c72d")
-	)
-	(wire
-		(pts
-			(xy 120.65 96.52) (xy 179.07 96.52)
+			(xy 160.02 58.42) (xy 195.58 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4643,7 +3751,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 83.82) (xy 39.37 83.82)
+			(xy 54.61 45.72) (xy 55.88 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4653,27 +3761,7 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 185.42) (xy 363.22 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7d262b1-bc3b-414b-b670-260c4c8b8301")
-	)
-	(wire
-		(pts
-			(xy 351.79 185.42) (xy 351.79 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9375565-757b-40c7-b685-1a7449646324")
-	)
-	(wire
-		(pts
-			(xy 212.09 99.06) (xy 233.68 99.06)
+			(xy 228.6 60.96) (xy 250.19 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4683,7 +3771,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 99.06) (xy 233.68 139.7)
+			(xy 250.19 60.96) (xy 250.19 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4693,37 +3781,17 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 195.58) (xy 373.38 195.58)
+			(xy 88.9 128.27) (xy 90.17 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e3149c80-42fa-4fd0-bbab-51d4ef26cbb2")
+		(uuid "e2bba836-daa3-465c-8016-96bfaf6e8c9a")
 	)
 	(wire
 		(pts
-			(xy 342.9 224.79) (xy 342.9 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3ad8a72-d41b-4568-95b3-2f926894ca98")
-	)
-	(wire
-		(pts
-			(xy 351.79 201.93) (xy 351.79 204.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3d4d898-85b0-4921-9b05-54bcd6bddc9f")
-	)
-	(wire
-		(pts
-			(xy 199.39 67.31) (xy 199.39 68.58)
+			(xy 215.9 29.21) (xy 215.9 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4733,7 +3801,7 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 48.26) (xy 346.71 49.53)
+			(xy 214.63 149.86) (xy 214.63 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4743,7 +3811,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 90.17) (xy 38.1 83.82)
+			(xy 54.61 52.07) (xy 54.61 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4753,7 +3821,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 163.83) (xy 87.63 165.1)
+			(xy 116.84 125.73) (xy 116.84 127)
 		)
 		(stroke
 			(width 0)
@@ -4763,7 +3831,7 @@
 	)
 	(wire
 		(pts
-			(xy 392.43 38.1) (xy 392.43 40.64)
+			(xy 260.35 139.7) (xy 260.35 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4773,17 +3841,7 @@
 	)
 	(wire
 		(pts
-			(xy 392.43 201.93) (xy 397.51 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f35b5e27-9b34-4d32-9cd1-87eeaddd0941")
-	)
-	(wire
-		(pts
-			(xy 60.96 142.24) (xy 60.96 152.4)
+			(xy 88.9 104.14) (xy 88.9 123.19)
 		)
 		(stroke
 			(width 0)
@@ -4793,17 +3851,7 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 156.21) (xy 369.57 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb767246-fa64-4b3b-84e8-936a45c8ca08")
-	)
-	(wire
-		(pts
-			(xy 87.63 172.72) (xy 87.63 173.99)
+			(xy 116.84 134.62) (xy 116.84 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4813,56 +3861,16 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 88.9) (xy 60.96 90.17)
+			(xy 144.78 175.26) (xy 144.78 180.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fcbc6ed6-1794-4afc-a175-4bdbf7c3b574")
+		(uuid "fe7bb63b-0dce-4b1b-888b-40dd4cf8e902")
 	)
-	(label "VOLUME_NULL"
-		(at 171.45 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1edbb127-38ac-42e2-81b0-f080f3a0847c")
-	)
-	(label "PITCH_NULL"
-		(at 171.45 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2628739e-23bd-4501-a558-237033635da3")
-	)
-	(label "PITCH_OUT"
-		(at 219.71 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "41d69b6a-8efb-4e87-823d-f5246619b1fc")
-	)
-	(label "VOLUME_OUT"
-		(at 219.71 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "53efe030-1db9-41e0-8cac-afcaa3243f79")
-	)
-	(label "VOLUME_DETECT"
-		(at 166.37 96.52 180)
+	(label "LEFT_DETECT"
+		(at 182.88 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4871,8 +3879,8 @@
 		)
 		(uuid "6c863c6c-a97a-4c6c-a35e-8a9d3d429d2c")
 	)
-	(label "PITCH_MIX"
-		(at 219.71 99.06 0)
+	(label "RIGHT_MIX"
+		(at 241.3 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4881,8 +3889,8 @@
 		)
 		(uuid "78505250-18ef-477e-9cf9-2b95ca5e1743")
 	)
-	(label "PITCH_DETECT"
-		(at 166.37 86.36 180)
+	(label "RIGHT_DETECT"
+		(at 182.88 48.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4891,8 +3899,8 @@
 		)
 		(uuid "9d6c1ee0-110c-46d8-b547-c2dfe57e28f3")
 	)
-	(label "VOLUME_MIX"
-		(at 219.71 96.52 0)
+	(label "LEFT_MIX"
+		(at 241.3 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4901,209 +3909,9 @@
 		)
 		(uuid "c58e6a9e-7e26-4f66-b009-9ef077bb5852")
 	)
-	(label "AUDIO_OUT"
-		(at 323.85 201.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c5ebbcbf-4502-4e2f-9e43-68ee508b5596")
-	)
-	(symbol
-		(lib_id "Transistor_BJT:BC548")
-		(at 387.35 201.93 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "01cd1836-bcee-428e-980f-40687df69057")
-		(property "Reference" "Q14"
-			(at 382.27 200.6599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BC548"
-			(at 382.27 203.1999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 382.27 203.835 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
-			(at 387.35 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.1A Ic, 30V Vce, Small Signal NPN Transistor, TO-92"
-			(at 387.35 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "NPN"
-			(at 387.35 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
-			(at 387.35 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ac309d29-7a43-42c9-94fd-9df5cdae2885")
-		)
-		(pin "2"
-			(uuid "3e638afe-03f9-4dc6-b71d-db70f16615da")
-		)
-		(pin "3"
-			(uuid "c9c514d9-5272-4243-a7a4-4cb5b33e5a4b")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "Q14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 114.3 163.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "07ec6159-7c7f-4cd9-aa8b-62abd66b40ed")
-		(property "Reference" "R8"
-			(at 114.3 157.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 114.3 160.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 165.608 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 114.3 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "811f0e55-42f7-43db-a4da-2e6ef2f998ec")
-		)
-		(pin "2"
-			(uuid "2d629fea-c78f-4591-8e9d-19d8c902e4a1")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 129.54 0)
+		(at 212.09 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5113,8 +3921,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08f65ec9-0bef-475a-bda7-e4752d0924f0")
-		(property "Reference" "#PWR029"
-			(at 195.58 135.89 0)
+		(property "Reference" "#PWR04"
+			(at 212.09 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5125,7 +3933,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.58 134.62 0)
+			(at 212.09 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5135,7 +3943,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 129.54 0)
+			(at 212.09 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5146,7 +3954,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 129.54 0)
+			(at 212.09 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5157,7 +3965,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 129.54 0)
+			(at 212.09 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5173,7 +3981,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR029")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -5181,7 +3989,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 45.72 90.17 90)
+		(at 62.23 52.07 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5192,7 +4000,7 @@
 		(dnp no)
 		(uuid "09eefa24-76ea-4a7b-aa87-1486dc0d44ba")
 		(property "Reference" "R2"
-			(at 45.72 92.964 90)
+			(at 62.23 54.864 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5201,8 +4009,8 @@
 				)
 			)
 		)
-		(property "Value" "4.7k"
-			(at 45.72 95.25 90)
+		(property "Value" "3.3k"
+			(at 62.23 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5212,7 +4020,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 88.392 90)
+			(at 62.23 50.292 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5223,7 +4031,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 90.17 0)
+			(at 62.23 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5234,7 +4042,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 45.72 90.17 0)
+			(at 62.23 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5260,86 +4068,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 363.22 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0ca08919-bc16-4ceb-a522-9e3e071495bd")
-		(property "Reference" "#PWR067"
-			(at 363.22 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 363.22 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 363.22 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 363.22 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 363.22 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "19eb77bd-346e-44a7-95a2-ec4796ea6961")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR067")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 392.43 40.64 0)
+		(at 260.35 142.24 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5350,8 +4080,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10c95a1c-cd0a-4921-8fa6-12fa99462100")
-		(property "Reference" "#PWR077"
-			(at 392.43 46.99 0)
+		(property "Reference" "#PWR09"
+			(at 260.35 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5362,7 +4092,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 392.43 45.72 0)
+			(at 260.35 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5372,7 +4102,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 392.43 40.64 0)
+			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5383,7 +4113,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 392.43 40.64 0)
+			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5394,7 +4124,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 392.43 40.64 0)
+			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5410,7 +4140,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR077")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -5418,7 +4148,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS86")
-		(at 69.85 86.36 0)
+		(at 97.79 48.26 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5428,8 +4158,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1166e15f-d304-455e-81c1-51e29a84127a")
-		(property "Reference" "U3"
-			(at 69.5452 95.25 0)
+		(property "Reference" "U2"
+			(at 97.4852 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5439,7 +4169,7 @@
 			)
 		)
 		(property "Value" "74LS86"
-			(at 69.5452 92.71 0)
+			(at 97.4852 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5449,7 +4179,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 86.36 0)
+			(at 97.79 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5460,7 +4190,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
-			(at 69.85 86.36 0)
+			(at 97.79 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5471,7 +4201,7 @@
 			)
 		)
 		(property "Description" "Quad 2-input XOR"
-			(at 69.85 86.36 0)
+			(at 97.79 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5526,7 +4256,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U3")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -5534,7 +4264,7 @@
 	)
 	(symbol
 		(lib_id "WeAct_BlackPill:STM32F411_Black_Pill")
-		(at 195.58 97.79 0)
+		(at 212.09 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5543,8 +4273,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1506b87e-3335-4571-aa09-fc963aca0621")
-		(property "Reference" "U1"
-			(at 194.31 97.79 90)
+		(property "Reference" "U3"
+			(at 210.82 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5554,7 +4284,7 @@
 			)
 		)
 		(property "Value" "STM32F401 BlackPill"
-			(at 196.85 97.79 90)
+			(at 213.36 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5564,7 +4294,7 @@
 			)
 		)
 		(property "Footprint" "WeAct_Black_Pill_V2.0:STM32F411_Black_Pill"
-			(at 191.77 83.82 0)
+			(at 208.28 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5575,7 +4305,7 @@
 			)
 		)
 		(property "Datasheet" "https://docs.zephyrproject.org/latest/boards/arm/blackpill_f411ce/doc/index.html"
-			(at 191.77 83.82 0)
+			(at 208.28 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5586,7 +4316,7 @@
 			)
 		)
 		(property "Description" "WeAct Black Pill V2.0 development board, based STM32F411CE, made by Dony Setiawan"
-			(at 195.58 97.79 0)
+			(at 212.09 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5719,7 +4449,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U1")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -5727,7 +4457,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS86")
-		(at 279.4 250.19 0)
+		(at 128.27 177.8 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5737,8 +4467,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15adec5d-cf39-4aeb-a8e9-3cfbc4311c8b")
-		(property "Reference" "U3"
-			(at 279.0952 241.3 0)
+		(property "Reference" "U2"
+			(at 127.9652 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5748,7 +4478,7 @@
 			)
 		)
 		(property "Value" "74LS86"
-			(at 279.0952 243.84 0)
+			(at 127.9652 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5758,7 +4488,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 279.4 250.19 0)
+			(at 128.27 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5769,7 +4499,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
-			(at 279.4 250.19 0)
+			(at 128.27 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5780,7 +4510,7 @@
 			)
 		)
 		(property "Description" "Quad 2-input XOR"
-			(at 279.4 250.19 0)
+			(at 128.27 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5835,125 +4565,15 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U3")
+					(reference "U2")
 					(unit 3)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BC548")
-		(at 370.84 224.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "17efcace-7c49-4fe9-a3eb-14bfb874cb74")
-		(property "Reference" "Q15"
-			(at 375.92 223.5199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BC548"
-			(at 375.92 226.0599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 375.92 226.695 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
-			(at 370.84 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.1A Ic, 30V Vce, Small Signal NPN Transistor, TO-92"
-			(at 370.84 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "NPN"
-			(at 370.84 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
-			(at 370.84 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c746063-3c13-4caf-8905-121723a749ee")
-		)
-		(pin "2"
-			(uuid "179e557e-e13d-40ae-bd25-b1127d36e58e")
-		)
-		(pin "3"
-			(uuid "91a5e9fb-784a-4f2a-b346-4bce40b81a8e")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "Q15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VCC")
-		(at 346.71 21.59 0)
+		(at 214.63 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5963,8 +4583,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c320b85-9c34-416b-8295-735b8ae8cf0b")
-		(property "Reference" "#PWR016"
-			(at 346.71 25.4 0)
+		(property "Reference" "#PWR05"
+			(at 214.63 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5975,7 +4595,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 346.71 16.51 0)
+			(at 214.63 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5985,7 +4605,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 346.71 21.59 0)
+			(at 214.63 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5996,7 +4616,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 346.71 21.59 0)
+			(at 214.63 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6007,7 +4627,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 346.71 21.59 0)
+			(at 214.63 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6023,7 +4643,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR016")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -6031,7 +4651,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 87.63 96.52 0)
+		(at 116.84 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6041,8 +4661,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f5cff28-ee8c-4cbd-ad59-1628729eccab")
-		(property "Reference" "#PWR034"
-			(at 87.63 102.87 0)
+		(property "Reference" "#PWR02"
+			(at 116.84 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6053,7 +4673,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 87.63 101.6 0)
+			(at 116.84 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6063,7 +4683,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 96.52 0)
+			(at 116.84 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6074,7 +4694,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 96.52 0)
+			(at 116.84 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6085,7 +4705,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 87.63 96.52 0)
+			(at 116.84 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6101,199 +4721,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_BJT:BC548")
-		(at 360.68 201.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2160075b-349d-4cdb-af1c-3077aa7f8a6f")
-		(property "Reference" "Q13"
-			(at 365.76 200.6599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BC548"
-			(at 365.76 203.1999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 365.76 203.835 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BC550-D.pdf"
-			(at 360.68 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.1A Ic, 30V Vce, Small Signal NPN Transistor, TO-92"
-			(at 360.68 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "NPN"
-			(at 360.68 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=C 2=B 3=E"
-			(at 360.68 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6cc92b03-2d84-416e-83be-a546a853e996")
-		)
-		(pin "2"
-			(uuid "c7b4cf4e-270b-4910-819c-6549a01fc18c")
-		)
-		(pin "3"
-			(uuid "ba9be392-414f-41a6-8cd4-62d6b2ab586a")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "Q13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 397.51 208.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "23dcaf4e-eef6-48f1-bea7-cd801989dbad")
-		(property "Reference" "R47"
-			(at 400.05 207.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47k"
-			(at 400.05 209.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 395.732 208.28 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 397.51 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 397.51 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f1164a04-636f-4c43-97f0-7a494ea463aa")
-		)
-		(pin "1"
-			(uuid "a950d787-e421-40cf-a136-e9398700a8bd")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R47")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -6301,7 +4729,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS86")
-		(at 69.85 163.83 0)
+		(at 97.79 125.73 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6311,8 +4739,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "262ac5f0-1e8f-458b-9e03-d7df826cab57")
-		(property "Reference" "U5"
-			(at 69.5452 154.94 0)
+		(property "Reference" "U4"
+			(at 97.4852 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6322,7 +4750,7 @@
 			)
 		)
 		(property "Value" "74LS86"
-			(at 69.5452 157.48 0)
+			(at 97.4852 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6332,7 +4760,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 163.83 0)
+			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6343,7 +4771,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
-			(at 69.85 163.83 0)
+			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6354,7 +4782,7 @@
 			)
 		)
 		(property "Description" "Quad 2-input XOR"
-			(at 69.85 163.83 0)
+			(at 97.79 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6409,93 +4837,15 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U5")
+					(reference "U4")
 					(unit 3)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 397.51 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "284d2b75-d250-4f05-9d83-660d4a7c1648")
-		(property "Reference" "#PWR069"
-			(at 397.51 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 397.51 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 397.51 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 397.51 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 397.51 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "607390c4-fed7-4bda-91ef-9877b6808696")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR069")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
-		(at 82.55 86.36 90)
+		(at 111.76 48.26 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6506,7 +4856,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a7a45e5-079d-49d4-886c-a2e4f169450d")
 		(property "Reference" "R1"
-			(at 82.55 80.01 90)
+			(at 111.76 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6515,8 +4865,8 @@
 				)
 			)
 		)
-		(property "Value" "1k"
-			(at 82.55 82.55 90)
+		(property "Value" "2.2k"
+			(at 111.76 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6526,7 +4876,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 88.138 90)
+			(at 111.76 50.038 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6537,7 +4887,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 86.36 0)
+			(at 111.76 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6548,7 +4898,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 82.55 86.36 0)
+			(at 111.76 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6574,89 +4924,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 392.43 34.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2cdb0e8c-d4ba-48f3-8ef7-6dfbfa89fd59")
-		(property "Reference" "C33"
-			(at 396.24 32.1309 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220u"
-			(at 396.24 34.6709 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 393.3952 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 392.43 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 392.43 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "10f20b93-157f-4ec0-920f-506a6eb2d05c")
-		)
-		(pin "1"
-			(uuid "e56d2bed-0674-4347-b359-221106017baa")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VCC")
-		(at 368.3 21.59 0)
+		(at 236.22 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6666,8 +4935,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e984038-c22c-4131-8e5a-8d13238da060")
-		(property "Reference" "#PWR017"
-			(at 368.3 25.4 0)
+		(property "Reference" "#PWR06"
+			(at 236.22 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6678,7 +4947,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 368.3 16.51 0)
+			(at 236.22 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6688,7 +4957,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 368.3 21.59 0)
+			(at 236.22 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6699,7 +4968,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.3 21.59 0)
+			(at 236.22 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6710,7 +4979,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 368.3 21.59 0)
+			(at 236.22 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6726,88 +4995,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 60.96 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30b8f7af-efe5-43b9-bd2a-b297082044d2")
-		(property "Reference" "R6"
-			(at 58.42 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1k"
-			(at 58.42 95.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.182 93.98 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 60.96 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "28f9d7f0-37ad-40ea-8283-321e3447f58d")
-		)
-		(pin "2"
-			(uuid "1c85f7d6-7468-47be-bff8-23103d8367ea")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R6")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -6815,7 +5003,7 @@
 	)
 	(symbol
 		(lib_id "4xxx:40106")
-		(at 346.71 35.56 0)
+		(at 214.63 137.16 0)
 		(unit 7)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6825,8 +5013,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3493e1e9-4c29-4bd7-aa99-8c59667fa268")
-		(property "Reference" "U2"
-			(at 353.06 34.2899 0)
+		(property "Reference" "U1"
+			(at 220.98 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6837,7 +5025,7 @@
 			)
 		)
 		(property "Value" "40106"
-			(at 353.06 36.8299 0)
+			(at 220.98 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6848,7 +5036,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 346.71 35.56 0)
+			(at 214.63 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6859,7 +5047,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/HEF40106B.pdf"
-			(at 346.71 35.56 0)
+			(at 214.63 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6870,7 +5058,7 @@
 			)
 		)
 		(property "Description" "Hex Schmitt trigger inverter"
-			(at 346.71 35.56 0)
+			(at 214.63 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6925,7 +5113,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U2")
+					(reference "U1")
 					(unit 7)
 				)
 			)
@@ -6933,7 +5121,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 38.1 100.33 0)
+		(at 54.61 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6943,8 +5131,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "389bc491-29f2-4493-ab9f-5ea580d3c2a5")
-		(property "Reference" "#PWR031"
-			(at 38.1 106.68 0)
+		(property "Reference" "#PWR03"
+			(at 54.61 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6955,7 +5143,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 38.1 105.41 0)
+			(at 54.61 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6965,7 +5153,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 100.33 0)
+			(at 54.61 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6976,7 +5164,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 100.33 0)
+			(at 54.61 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6987,7 +5175,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 38.1 100.33 0)
+			(at 54.61 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7003,178 +5191,15 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR031")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 342.9 232.41 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3946c1b3-1ddf-4886-8fa5-2d380fcab156")
-		(property "Reference" "C15"
-			(at 339.09 231.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10n"
-			(at 339.09 233.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 341.9348 236.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 342.9 232.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 342.9 232.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "664be58d-3a29-4f50-95ab-041aeffe8512")
-		)
-		(pin "2"
-			(uuid "13b38b9d-e07c-49c8-b8e6-7985190fc976")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 60.96 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "41b4c828-4000-4c24-89bc-e50081a7bfe0")
-		(property "Reference" "R5"
-			(at 58.42 154.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1k"
-			(at 58.42 157.4799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.182 156.21 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 60.96 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "147f8448-7613-4581-9eda-c2c748da8819")
-		)
-		(pin "2"
-			(uuid "63076036-a6f6-4114-9aa4-966b7e875b6b")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 373.38 168.91 180)
+		(lib_id "power:GND")
+		(at 119.38 181.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7183,31 +5208,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "42172b92-4780-44ca-bc91-5380299aee8a")
-		(property "Reference" "C32"
-			(at 377.19 167.6399 0)
+		(uuid "3d72b8f3-e981-45d7-8284-d90b857b9126")
+		(property "Reference" "#PWR013"
+			(at 119.38 187.96 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "100u"
-			(at 377.19 170.1799 0)
+		(property "Value" "GND"
+			(at 119.38 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 372.4148 165.1 0)
+			(at 119.38 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7218,7 +5242,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 373.38 168.91 0)
+			(at 119.38 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7228,8 +5252,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 373.38 168.91 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 119.38 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7240,15 +5264,90 @@
 			)
 		)
 		(pin "1"
-			(uuid "64e0a128-8d51-4733-a48a-7e751e488ef8")
-		)
-		(pin "2"
-			(uuid "394f297f-d61b-4778-a5bd-463649f04c04")
+			(uuid "06e81732-3cf3-489a-bf98-0f56ded9d3fa")
 		)
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "C32")
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "418299be-868a-4d47-a379-961dac828aa2")
+		(property "Reference" "#PWR014"
+			(at 144.78 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 144.78 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7766c45-a73c-4f10-b234-cef3146aba64")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -7256,7 +5355,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 87.63 91.44 0)
+		(at 116.84 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7266,8 +5365,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "425e5892-ae53-4560-b2dc-895dcf4abdcf")
-		(property "Reference" "C3"
-			(at 91.44 90.1699 0)
+		(property "Reference" "C1"
+			(at 120.65 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7277,8 +5376,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470p"
-			(at 91.44 92.7099 0)
+		(property "Value" "1n"
+			(at 120.65 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7289,7 +5388,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.5952 95.25 0)
+			(at 117.8052 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7300,7 +5399,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 91.44 0)
+			(at 116.84 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7311,7 +5410,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 87.63 91.44 0)
+			(at 116.84 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7330,7 +5429,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "C3")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -7338,8 +5437,8 @@
 	)
 	(symbol
 		(lib_id "4xxx:40106")
-		(at 255.27 251.46 0)
-		(unit 3)
+		(at 81.28 45.72 0)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7348,8 +5447,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49d96907-0ceb-4cf6-919b-8e3b8eaa945b")
-		(property "Reference" "U2"
-			(at 255.27 242.57 0)
+		(property "Reference" "U1"
+			(at 81.28 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7359,7 +5458,7 @@
 			)
 		)
 		(property "Value" "40106"
-			(at 255.27 245.11 0)
+			(at 81.28 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7369,7 +5468,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 251.46 0)
+			(at 81.28 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7380,7 +5479,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/HEF40106B.pdf"
-			(at 255.27 251.46 0)
+			(at 81.28 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7391,7 +5490,7 @@
 			)
 		)
 		(property "Description" "Hex Schmitt trigger inverter"
-			(at 255.27 251.46 0)
+			(at 81.28 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7446,175 +5545,15 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U2")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 363.22 232.41 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4b753621-1089-448c-8ec1-31866da4ec4b")
-		(property "Reference" "R46"
-			(at 365.76 231.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47k"
-			(at 365.76 233.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 361.442 232.41 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 363.22 232.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 363.22 232.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "73328211-6b3d-4e96-a47b-46948da77fd4")
-		)
-		(pin "1"
-			(uuid "70d96a8f-2ef8-4166-82cf-f30d83016411")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 351.79 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5c92323b-ca43-4220-a1ac-79d66ac5399c")
-		(property "Reference" "#PWR066"
-			(at 351.79 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 351.79 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 351.79 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 351.79 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 351.79 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ddbf7039-c6e8-4ea3-a95f-28124aff1285")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR066")
-					(unit 1)
+					(reference "U1")
+					(unit 2)
 				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "4xxx:40106")
-		(at 255.27 266.7 0)
+		(at 130.81 125.73 0)
 		(unit 6)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7623,9 +5562,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5cd2a38f-5b3f-4a9c-bbde-dc521bbe79e5")
-		(property "Reference" "U2"
-			(at 255.27 257.81 0)
+		(uuid "49d96907-0ceb-4cf6-919b-8e3b8eaa945c")
+		(property "Reference" "U1"
+			(at 130.81 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7635,7 +5574,7 @@
 			)
 		)
 		(property "Value" "40106"
-			(at 255.27 260.35 0)
+			(at 130.81 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7645,7 +5584,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 266.7 0)
+			(at 130.81 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7656,7 +5595,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/HEF40106B.pdf"
-			(at 255.27 266.7 0)
+			(at 130.81 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7667,7 +5606,7 @@
 			)
 		)
 		(property "Description" "Hex Schmitt trigger inverter"
-			(at 255.27 266.7 0)
+			(at 130.81 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7722,7 +5661,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U2")
+					(reference "U1")
 					(unit 6)
 				)
 			)
@@ -7730,7 +5669,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 38.1 182.88 0)
+		(at 54.61 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7740,8 +5679,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "621251c5-ad65-4b2f-8e0b-c9b493ee4ab8")
-		(property "Reference" "#PWR033"
-			(at 38.1 189.23 0)
+		(property "Reference" "#PWR010"
+			(at 54.61 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7752,7 +5691,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 38.1 187.96 0)
+			(at 54.61 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7762,7 +5701,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 182.88 0)
+			(at 54.61 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7773,7 +5712,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 182.88 0)
+			(at 54.61 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7784,7 +5723,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 38.1 182.88 0)
+			(at 54.61 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7800,7 +5739,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR033")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -7808,8 +5747,8 @@
 	)
 	(symbol
 		(lib_id "4xxx:40106")
-		(at 46.99 83.82 0)
-		(unit 1)
+		(at 63.5 128.27 0)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7818,8 +5757,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6487d82c-816b-4d52-af7b-e3c04a503eaa")
-		(property "Reference" "U2"
-			(at 46.99 74.93 0)
+		(property "Reference" "U1"
+			(at 63.5 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7829,7 +5768,7 @@
 			)
 		)
 		(property "Value" "40106"
-			(at 46.99 77.47 0)
+			(at 63.5 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7839,7 +5778,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 83.82 0)
+			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7850,7 +5789,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/HEF40106B.pdf"
-			(at 46.99 83.82 0)
+			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7861,7 +5800,7 @@
 			)
 		)
 		(property "Description" "Hex Schmitt trigger inverter"
-			(at 46.99 83.82 0)
+			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7916,1165 +5855,16 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 346.71 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6595c3b8-7241-4ff8-a4ec-f9ed4578d03d")
-		(property "Reference" "#PWR030"
-			(at 346.71 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 346.71 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 346.71 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 346.71 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 346.71 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ff145759-f9dd-46bd-b5dd-0acacb5ec222")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 87.63 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6a21ec36-d08e-4d01-b53c-beb0856cecba")
-		(property "Reference" "#PWR035"
-			(at 87.63 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 87.63 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 87.63 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fb68355b-0bea-4dcb-b14e-bb2d476cf9d2")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 397.51 213.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7031adfa-610f-4db9-b228-7454e33df716")
-		(property "Reference" "#PWR072"
-			(at 397.51 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 397.51 218.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 397.51 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 397.51 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 397.51 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "df42ca61-ad07-43c8-ad4c-75390c7a140f")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR072")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 87.63 153.67 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7177a95b-b670-4fca-a563-6246ff408a00")
-		(property "Reference" "#PWR019"
-			(at 87.63 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 87.63 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 87.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c0e739ed-ffd7-4b38-acac-bbf5a409ef8f")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xx:74LS86")
-		(at 279.4 267.97 0)
-		(unit 4)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7db4d824-8de8-4989-b8d4-86df5eeabc80")
-		(property "Reference" "U3"
-			(at 279.0952 259.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "74LS86"
-			(at 279.0952 261.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 279.4 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
-			(at 279.4 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Quad 2-input XOR"
-			(at 279.4 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "11"
-			(uuid "28e8c812-f5ec-42df-8df4-8625f89ef91a")
-		)
-		(pin "6"
-			(uuid "338d4b94-501a-47fd-81a9-df07eddc383a")
-		)
-		(pin "8"
-			(uuid "b1297bfd-cf10-4421-a79e-ec2064724fd1")
-		)
-		(pin "5"
-			(uuid "1cd3bc8f-3149-4279-9e34-422b8d5c645d")
-		)
-		(pin "13"
-			(uuid "638de993-a2e2-44be-8e54-43325f0d6a7a")
-		)
-		(pin "12"
-			(uuid "695dc700-fff2-4a90-85c7-071defaa57d3")
-		)
-		(pin "14"
-			(uuid "2f93705b-393c-4880-a5d8-ea0fd8c420aa")
-		)
-		(pin "1"
-			(uuid "3e5ca5ae-34f2-4294-8d89-a8a16e428f11")
-		)
-		(pin "10"
-			(uuid "fc0932e5-ad77-4f56-91fd-6ddf56d23d2c")
-		)
-		(pin "7"
-			(uuid "dea15d47-8f24-41d3-ad8d-23439456c51b")
-		)
-		(pin "9"
-			(uuid "af94a4eb-a905-4ef4-92ce-00902a34e4a8")
-		)
-		(pin "2"
-			(uuid "2caebe50-13f0-4874-ad7c-52097bb9e055")
-		)
-		(pin "4"
-			(uuid "06d2e543-6467-493d-8d87-5346c633c6cd")
-		)
-		(pin "3"
-			(uuid "a52753b2-fc71-4fd7-a5e7-e3719f8747cd")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U3")
+					(reference "U1")
 					(unit 4)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 87.63 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "867228fd-8e36-425b-8144-f0b4c31e27de")
-		(property "Reference" "C4"
-			(at 91.44 167.6399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "470p"
-			(at 91.44 170.1799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.5952 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 87.63 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "bd51a064-0c5f-4f29-a7ba-7b5f744b1a1a")
-		)
-		(pin "1"
-			(uuid "726f27fa-058e-4cde-90fe-1bb2eb393368")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 384.81 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "88b84ec8-b3ef-4c3e-a71d-f3fd63374f1c")
-		(property "Reference" "#PWR068"
-			(at 384.81 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 384.81 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 384.81 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 384.81 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 384.81 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bc564855-c247-41d5-a19c-0b536e0132be")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR068")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Antenna")
-		(at 38.1 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "89071159-4585-4678-87ab-f4246c072af7")
-		(property "Reference" "AE1"
-			(at 35.56 75.5649 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Antenna"
-			(at 35.56 78.1049 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Antenna"
-			(at 38.1 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "31a71f67-6476-452d-9340-3cb8c333c130")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "AE1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 342.9 237.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8fb37f37-d14f-47e5-a1d3-e96e673fffc5")
-		(property "Reference" "#PWR079"
-			(at 342.9 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 342.9 242.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 342.9 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 342.9 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 342.9 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b15042a9-4bdc-47e3-99e3-f96db725f473")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR079")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 397.51 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "91338637-1a13-4c72-9ee8-3b65ea55706d")
-		(property "Reference" "R44"
-			(at 400.05 189.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47k"
-			(at 400.05 191.7699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 395.732 190.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 397.51 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 397.51 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "42d85540-2aba-4282-8178-90b2bea568d7")
-		)
-		(pin "1"
-			(uuid "99cd42f3-85d0-4939-a3fb-9d8e088c55b2")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R44")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Antenna")
-		(at 38.1 158.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9165aca5-af33-415e-8fa6-1a5d2e635512")
-		(property "Reference" "AE2"
-			(at 35.56 158.1149 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Antenna"
-			(at 35.56 160.6549 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 38.1 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Antenna"
-			(at 38.1 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ff8ded86-09a1-4ed4-b609-6ea1bb3a2743")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "AE2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 45.72 172.72 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a57de0fc-b5de-438f-9ffb-82c8272f3321")
-		(property "Reference" "R3"
-			(at 45.72 175.514 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 45.72 177.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 45.72 170.942 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 45.72 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5083b8f0-8fd4-453a-bb59-f69efe606522")
-		)
-		(pin "2"
-			(uuid "960ca5db-6935-47ed-98b0-e312df877ae8")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Audio:AudioJack3")
-		(at 382.27 156.21 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "aaae38b9-4da0-4205-900e-95654b7862f4")
-		(property "Reference" "J1"
-			(at 389.5725 155.5749 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "AudioJack3"
-			(at 389.5725 158.1149 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 382.27 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 382.27 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS)"
-			(at 382.27 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "T"
-			(uuid "fe237f03-62d6-4e74-883e-0900a94af499")
-		)
-		(pin "R"
-			(uuid "86d76b97-7c09-41e7-b748-04f91fdb3102")
-		)
-		(pin "S"
-			(uuid "44351641-0f9d-438d-b565-28086898dc64")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 363.22 237.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ab5bd2b9-87a8-4c32-841f-17cb158c3c97")
-		(property "Reference" "#PWR070"
-			(at 363.22 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 363.22 242.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 363.22 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 363.22 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 363.22 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6f3c41d7-4cbb-4e35-a529-8e633a1e98f4")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR070")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "4xxx:40106")
-		(at 101.6 86.36 0)
-		(unit 2)
+		(at 81.28 128.27 0)
+		(unit 5)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9082,9 +5872,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b0101fe4-1dcc-46f2-8bfe-d6b2dd20f0d2")
-		(property "Reference" "U2"
-			(at 101.6 77.47 0)
+		(uuid "6487d82c-816b-4d52-af7b-e3c04a503eab")
+		(property "Reference" "U1"
+			(at 81.28 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9094,7 +5884,7 @@
 			)
 		)
 		(property "Value" "40106"
-			(at 101.6 80.01 0)
+			(at 81.28 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9104,7 +5894,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 86.36 0)
+			(at 81.28 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9115,7 +5905,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/HEF40106B.pdf"
-			(at 101.6 86.36 0)
+			(at 81.28 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9126,7 +5916,7 @@
 			)
 		)
 		(property "Description" "Hex Schmitt trigger inverter"
-			(at 101.6 86.36 0)
+			(at 81.28 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9181,658 +5971,16 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U2")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 87.63 81.28 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b77dfd25-a766-4319-a127-f646d3429981")
-		(property "Reference" "R9"
-			(at 90.17 80.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "6.8k"
-			(at 90.17 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 89.408 81.28 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 87.63 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "46490068-f85d-49e4-89b3-00040adec392")
-		)
-		(pin "2"
-			(uuid "f912eb1d-c852-4e89-9bfb-d70447190b9b")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 87.63 76.2 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bccefff4-f33c-42d0-9dcc-f7f0126fad17")
-		(property "Reference" "#PWR018"
-			(at 87.63 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 87.63 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 87.63 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "20ff48fe-dad4-4902-902d-b3205b306fc0")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 392.43 27.94 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c06cd783-b838-4606-a4c4-49f7b3d703ec")
-		(property "Reference" "#PWR076"
-			(at 392.43 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 392.43 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 392.43 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 392.43 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 392.43 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e8e0311b-c24c-4626-b8b0-a4b586c9e862")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR076")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 38.1 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c642ea59-99fe-4f3e-811b-15b788839d6a")
-		(property "Reference" "C2"
-			(at 35.306 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100p"
-			(at 35.306 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 39.0652 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 38.1 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0fb6fb0c-5017-418b-be58-571897a6fae8")
-		)
-		(pin "2"
-			(uuid "15f50173-bd4e-4a4f-ba5d-4cea3ddefded")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 38.1 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c9c68004-30d7-491a-a59b-235d6020b8ff")
-		(property "Reference" "C1"
-			(at 35.306 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100p"
-			(at 35.306 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 39.0652 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 38.1 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "64e5544f-4f24-4e29-885a-fed207acfafc")
-		)
-		(pin "2"
-			(uuid "61991d25-e608-421e-acc7-157a7fbab9bc")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 351.79 208.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cb6d5da4-ad2c-4e8b-be8b-d323e1805db9")
-		(property "Reference" "R42"
-			(at 354.33 207.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47k"
-			(at 354.33 209.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 350.012 208.28 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 351.79 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 351.79 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "937a58e0-d23f-43ae-8151-32505f998970")
-		)
-		(pin "1"
-			(uuid "b1473466-33cf-4366-b043-3f20605c7fa7")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 373.38 237.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cca99727-f981-455f-a0e2-b0e098aee12a")
-		(property "Reference" "#PWR071"
-			(at 373.38 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 373.38 242.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 373.38 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "06c83c74-1e1b-4df8-8cab-72890304f8e1")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR071")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 82.55 163.83 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ccf7d021-f5eb-49d6-8081-91d5007c177d")
-		(property "Reference" "R4"
-			(at 82.55 157.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 82.55 160.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 82.55 165.608 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 82.55 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6d727041-8a95-409c-90af-c45c5599995f")
-		)
-		(pin "2"
-			(uuid "100969e5-50b4-412b-bd1e-d6f10f92eb8d")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R4")
-					(unit 1)
+					(reference "U1")
+					(unit 5)
 				)
 			)
 		)
 	)
 	(symbol
 		(lib_id "4xxx:40106")
-		(at 101.6 163.83 0)
-		(unit 5)
+		(at 63.5 45.72 0)
+		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9840,9 +5988,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d3bc5777-bdab-4df9-971d-ef78f96525b4")
-		(property "Reference" "U4"
-			(at 101.6 154.94 0)
+		(uuid "6487d82c-816b-4d52-af7b-e3c04a503eac")
+		(property "Reference" "U1"
+			(at 63.5 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9852,7 +6000,7 @@
 			)
 		)
 		(property "Value" "40106"
-			(at 101.6 157.48 0)
+			(at 63.5 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9862,7 +6010,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 163.83 0)
+			(at 63.5 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9873,7 +6021,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/HEF40106B.pdf"
-			(at 101.6 163.83 0)
+			(at 63.5 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9884,7 +6032,7 @@
 			)
 		)
 		(property "Description" "Hex Schmitt trigger inverter"
-			(at 101.6 163.83 0)
+			(at 63.5 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9925,10 +6073,10 @@
 			(uuid "52c46909-6672-47d0-a87d-f754893e589c")
 		)
 		(pin "4"
-			(uuid "ff403e11-390f-4896-abde-5d2c14c374e9")
+			(uuid "e85ba997-50df-4576-8877-eb7fcc747630")
 		)
 		(pin "3"
-			(uuid "902d461d-ecc9-401f-8663-74f6194eeb1d")
+			(uuid "165d7e7b-b9fd-480d-a907-e427adb77203")
 		)
 		(pin "2"
 			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4768")
@@ -9939,85 +6087,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U4")
-					(unit 5)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 351.79 213.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d881b300-cce6-4273-a4c0-c73375386960")
-		(property "Reference" "#PWR065"
-			(at 351.79 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 351.79 218.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 351.79 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 351.79 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 351.79 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "743479ef-9b97-4ac9-9606-d267aa18728e")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR065")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -10025,7 +6095,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 369.57 156.21 0)
+		(at 214.63 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10034,9 +6104,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d8ae0e0a-9f82-401a-ae9c-1d99f27a38c4")
-		(property "Reference" "#PWR02"
-			(at 369.57 162.56 0)
+		(uuid "6595c3b8-7241-4ff8-a4ec-f9ed4578d03d")
+		(property "Reference" "#PWR011"
+			(at 214.63 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10047,7 +6117,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 369.57 161.29 0)
+			(at 214.63 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10057,7 +6127,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 369.57 156.21 0)
+			(at 214.63 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10068,7 +6138,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 369.57 156.21 0)
+			(at 214.63 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10079,7 +6149,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 369.57 156.21 0)
+			(at 214.63 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10090,12 +6160,90 @@
 			)
 		)
 		(pin "1"
-			(uuid "c7c37b59-0e76-4bac-a763-11fe7aebb5ba")
+			(uuid "ff145759-f9dd-46bd-b5dd-0acacb5ec222")
 		)
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR02")
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 116.84 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a21ec36-d08e-4d01-b53c-beb0856cecba")
+		(property "Reference" "#PWR08"
+			(at 116.84 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 116.84 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb68355b-0bea-4dcb-b14e-bb2d476cf9d2")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -10103,8 +6251,8 @@
 	)
 	(symbol
 		(lib_id "74xx:74LS86")
-		(at 368.3 35.56 0)
-		(unit 5)
+		(at 153.67 177.8 0)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10112,31 +6260,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dbc40be2-664a-4ff9-8b41-cea5e693757a")
-		(property "Reference" "U3"
-			(at 374.65 34.2899 0)
+		(uuid "7db4d824-8de8-4989-b8d4-86df5eeabc80")
+		(property "Reference" "U2"
+			(at 153.3652 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "74LS86"
-			(at 374.65 36.8299 0)
+			(at 153.3652 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 368.3 35.56 0)
+			(at 153.67 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10147,7 +6293,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
-			(at 368.3 35.56 0)
+			(at 153.67 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10158,7 +6304,962 @@
 			)
 		)
 		(property "Description" "Quad 2-input XOR"
-			(at 368.3 35.56 0)
+			(at 153.67 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "11"
+			(uuid "28e8c812-f5ec-42df-8df4-8625f89ef91a")
+		)
+		(pin "6"
+			(uuid "338d4b94-501a-47fd-81a9-df07eddc383a")
+		)
+		(pin "8"
+			(uuid "b1297bfd-cf10-4421-a79e-ec2064724fd1")
+		)
+		(pin "5"
+			(uuid "1cd3bc8f-3149-4279-9e34-422b8d5c645d")
+		)
+		(pin "13"
+			(uuid "638de993-a2e2-44be-8e54-43325f0d6a7a")
+		)
+		(pin "12"
+			(uuid "695dc700-fff2-4a90-85c7-071defaa57d3")
+		)
+		(pin "14"
+			(uuid "2f93705b-393c-4880-a5d8-ea0fd8c420aa")
+		)
+		(pin "1"
+			(uuid "3e5ca5ae-34f2-4294-8d89-a8a16e428f11")
+		)
+		(pin "10"
+			(uuid "fc0932e5-ad77-4f56-91fd-6ddf56d23d2c")
+		)
+		(pin "7"
+			(uuid "dea15d47-8f24-41d3-ad8d-23439456c51b")
+		)
+		(pin "9"
+			(uuid "af94a4eb-a905-4ef4-92ce-00902a34e4a8")
+		)
+		(pin "2"
+			(uuid "2caebe50-13f0-4874-ad7c-52097bb9e055")
+		)
+		(pin "4"
+			(uuid "06d2e543-6467-493d-8d87-5346c633c6cd")
+		)
+		(pin "3"
+			(uuid "a52753b2-fc71-4fd7-a5e7-e3719f8747cd")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "U2")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 116.84 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "867228fd-8e36-425b-8144-f0b4c31e27de")
+		(property "Reference" "C3"
+			(at 120.65 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1n"
+			(at 120.65 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 117.8052 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 116.84 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bd51a064-0c5f-4f29-a7ba-7b5f744b1a1a")
+		)
+		(pin "1"
+			(uuid "726f27fa-058e-4cde-90fe-1bb2eb393368")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Antenna")
+		(at 54.61 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89071159-4585-4678-87ab-f4246c072af7")
+		(property "Reference" "AE1"
+			(at 52.07 37.4649 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Antenna"
+			(at 52.07 40.0049 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Antenna"
+			(at 54.61 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "31a71f67-6476-452d-9340-3cb8c333c130")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "AE1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Antenna")
+		(at 54.61 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9165aca5-af33-415e-8fa6-1a5d2e635512")
+		(property "Reference" "AE2"
+			(at 52.07 120.0149 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Antenna"
+			(at 52.07 122.5549 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Antenna"
+			(at 54.61 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff8ded86-09a1-4ed4-b609-6ea1bb3a2743")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "AE2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 260.35 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9fe3d90d-eb6c-49c2-a819-8e15d898a08b")
+		(property "Reference" "C4"
+			(at 264.16 134.6199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 264.16 137.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 261.3152 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 260.35 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b292107f-9c90-4ce1-86e2-a5faae8401e5")
+		)
+		(pin "1"
+			(uuid "d1a3e93c-9ca2-49a1-8a21-f8680158e2b3")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 62.23 134.62 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a57de0fc-b5de-438f-9ffb-82c8272f3321")
+		(property "Reference" "R4"
+			(at 62.23 137.414 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 62.23 139.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 132.842 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 62.23 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5083b8f0-8fd4-453a-bb59-f69efe606522")
+		)
+		(pin "2"
+			(uuid "960ca5db-6935-47ed-98b0-e312df877ae8")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "4xxx:40106")
+		(at 130.81 48.26 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b0101fe4-1dcc-46f2-8bfe-d6b2dd20f0d2")
+		(property "Reference" "U1"
+			(at 130.81 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "40106"
+			(at 130.81 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/HEF40106B.pdf"
+			(at 130.81 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hex Schmitt trigger inverter"
+			(at 130.81 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "14"
+			(uuid "45e219bc-ed6f-4258-bfb7-68e829727fa4")
+		)
+		(pin "7"
+			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e975384")
+		)
+		(pin "13"
+			(uuid "e5952a55-1dd9-4827-8732-c95a4c063163")
+		)
+		(pin "12"
+			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3ccb")
+		)
+		(pin "11"
+			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b669")
+		)
+		(pin "10"
+			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397cf")
+		)
+		(pin "9"
+			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d63d")
+		)
+		(pin "8"
+			(uuid "cd410208-502a-411f-8f83-f2177c5d2006")
+		)
+		(pin "6"
+			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d10")
+		)
+		(pin "5"
+			(uuid "52c46909-6672-47d0-a87d-f754893e589d")
+		)
+		(pin "4"
+			(uuid "e85ba997-50df-4576-8877-eb7fcc747631")
+		)
+		(pin "3"
+			(uuid "165d7e7b-b9fd-480d-a907-e427adb77204")
+		)
+		(pin "2"
+			(uuid "1e21e822-15c1-4137-ba1f-9af3024f4769")
+		)
+		(pin "1"
+			(uuid "d200a531-1e28-4717-8c29-21e5228d9063")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "U1")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 260.35 129.54 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c06cd783-b838-4606-a4c4-49f7b3d703ec")
+		(property "Reference" "#PWR07"
+			(at 260.35 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 260.35 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 260.35 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 260.35 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8e0311b-c24c-4626-b8b0-a4b586c9e862")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 54.61 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c642ea59-99fe-4f3e-811b-15b788839d6a")
+		(property "Reference" "C5"
+			(at 51.816 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "330p"
+			(at 51.816 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.5752 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 54.61 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0fb6fb0c-5017-418b-be58-571897a6fae8")
+		)
+		(pin "2"
+			(uuid "15f50173-bd4e-4a4f-ba5d-4cea3ddefded")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 54.61 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9c68004-30d7-491a-a59b-235d6020b8ff")
+		(property "Reference" "C2"
+			(at 51.816 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "330p"
+			(at 51.816 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.5752 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 54.61 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64e5544f-4f24-4e29-885a-fed207acfafc")
+		)
+		(pin "2"
+			(uuid "61991d25-e608-421e-acc7-157a7fbab9bc")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 111.76 125.73 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ccf7d021-f5eb-49d6-8081-91d5007c177d")
+		(property "Reference" "R3"
+			(at 111.76 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 111.76 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 127.508 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 111.76 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d727041-8a95-409c-90af-c45c5599995f")
+		)
+		(pin "2"
+			(uuid "100969e5-50b4-412b-bd1e-d6f10f92eb8d")
+		)
+		(instances
+			(project "midi-theremin"
+				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xx:74LS86")
+		(at 236.22 137.16 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dbc40be2-664a-4ff9-8b41-cea5e693757a")
+		(property "Reference" "U2"
+			(at 242.57 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74LS86"
+			(at 242.57 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
+			(at 236.22 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Quad 2-input XOR"
+			(at 236.22 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10213,537 +7314,15 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U3")
+					(reference "U2")
 					(unit 5)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 337.82 224.79 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e178766e-fc72-4b0c-bee4-1b52133584d2")
-		(property "Reference" "R50"
-			(at 337.82 218.44 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "120"
-			(at 337.82 220.98 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 337.82 226.568 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 337.82 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 337.82 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1442e7d0-58fe-4e9e-aeeb-9e3331c64f50")
-		)
-		(pin "1"
-			(uuid "ef86931d-8e50-4efa-bbcc-04f82ee61592")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R50")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "4xxx:40106")
-		(at 46.99 166.37 0)
-		(unit 4)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e37d2f1a-e9e3-41c0-bd1c-587f92523788")
-		(property "Reference" "U4"
-			(at 46.99 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "40106"
-			(at 46.99 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/HEF40106B.pdf"
-			(at 46.99 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Hex Schmitt trigger inverter"
-			(at 46.99 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "14"
-			(uuid "45e219bc-ed6f-4258-bfb7-68e829727fa4")
-		)
-		(pin "7"
-			(uuid "549c9e37-185f-4f3b-9e8b-f4ca1e975384")
-		)
-		(pin "13"
-			(uuid "e5952a55-1dd9-4827-8732-c95a4c063163")
-		)
-		(pin "12"
-			(uuid "4c5c7018-3db7-4c40-84d6-954f127e3ccb")
-		)
-		(pin "11"
-			(uuid "d12ab0d7-daf3-487e-aba0-22bec3b0b669")
-		)
-		(pin "10"
-			(uuid "a73e4fa5-fb29-48ec-a7ff-75c4943397cf")
-		)
-		(pin "9"
-			(uuid "18cdf7be-ad3b-4d3a-a16d-6690d561d63d")
-		)
-		(pin "8"
-			(uuid "cd410208-502a-411f-8f83-f2177c5d2006")
-		)
-		(pin "6"
-			(uuid "67d02e36-eb8a-4e52-8466-ad524d955d10")
-		)
-		(pin "5"
-			(uuid "52c46909-6672-47d0-a87d-f754893e589d")
-		)
-		(pin "4"
-			(uuid "e85ba997-50df-4576-8877-eb7fcc747630")
-		)
-		(pin "3"
-			(uuid "165d7e7b-b9fd-480d-a907-e427adb77203")
-		)
-		(pin "2"
-			(uuid "ad815bf0-1fec-45d6-801b-5bfc6f20df4a")
-		)
-		(pin "1"
-			(uuid "cd7a8e85-a590-4563-9c23-ad5f7ea80c81")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "U4")
-					(unit 4)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 344.17 201.93 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e6638231-5077-4518-9ed9-4936be713172")
-		(property "Reference" "C19"
-			(at 344.17 194.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10n"
-			(at 344.17 196.85 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 347.98 200.9648 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 344.17 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 344.17 201.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "18282f24-f026-4822-988f-7dd62d096291")
-		)
-		(pin "2"
-			(uuid "ea6145c3-62fe-4aa1-a405-ea541fb54015")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "C19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 351.79 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eb7a75d7-f515-45b5-9ced-a0aeef7fcb5b")
-		(property "Reference" "R41"
-			(at 354.33 189.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47k"
-			(at 354.33 191.7699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 350.012 190.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 351.79 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 351.79 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "70b6d7fe-f2b9-4c86-92aa-29e731756633")
-		)
-		(pin "1"
-			(uuid "9d96730d-4a26-449d-9f9f-4b4c3a598b0f")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 363.22 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f02acb62-47c3-4100-b579-c32ad33ccbdf")
-		(property "Reference" "R43"
-			(at 365.76 189.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 365.76 191.7699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 361.442 190.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 363.22 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 363.22 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ec9c3f3f-f373-424c-9d25-60e63bc98bca")
-		)
-		(pin "1"
-			(uuid "a4eb9857-6aa7-40eb-a110-1875dc3d36ad")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 87.63 158.75 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f2b68db2-bfb8-43f0-8bae-977c4162719c")
-		(property "Reference" "R10"
-			(at 90.17 157.4799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "6.8k"
-			(at 90.17 160.0199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 89.408 158.75 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 87.63 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a1807411-3682-4025-a48f-572b32eda19d")
-		)
-		(pin "2"
-			(uuid "e63a6bc2-1f00-4986-b135-1a4b96b02106")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VCC")
-		(at 194.31 66.04 0)
+		(at 210.82 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10753,8 +7332,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fcc97a37-4831-4b58-b831-7f3b814bfa0b")
-		(property "Reference" "#PWR015"
-			(at 194.31 69.85 0)
+		(property "Reference" "#PWR01"
+			(at 210.82 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10765,7 +7344,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 194.31 60.96 0)
+			(at 210.82 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10775,7 +7354,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 66.04 0)
+			(at 210.82 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10786,7 +7365,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 66.04 0)
+			(at 210.82 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10797,7 +7376,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 194.31 66.04 0)
+			(at 210.82 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10813,87 +7392,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 114.3 86.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fdbcc6c6-c2e2-4346-a199-10a1d898ec28")
-		(property "Reference" "R7"
-			(at 114.3 80.01 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 114.3 82.55 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 88.138 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 114.3 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a67983d5-b40a-43eb-8f03-3716c8bd1d9f")
-		)
-		(pin "2"
-			(uuid "12d1ad78-7379-4bf7-82a1-9346772c3ebd")
-		)
-		(instances
-			(project "midi-theremin"
-				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "R7")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -10901,7 +7400,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 368.3 49.53 0)
+		(at 236.22 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10911,8 +7410,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ffd7fc5a-d829-4752-930a-6a1e4f3baa85")
-		(property "Reference" "#PWR032"
-			(at 368.3 55.88 0)
+		(property "Reference" "#PWR012"
+			(at 236.22 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10923,7 +7422,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 368.3 54.61 0)
+			(at 236.22 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10933,7 +7432,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 368.3 49.53 0)
+			(at 236.22 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10944,7 +7443,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.3 49.53 0)
+			(at 236.22 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10955,7 +7454,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 368.3 49.53 0)
+			(at 236.22 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10971,7 +7470,7 @@
 		(instances
 			(project "midi-theremin"
 				(path "/2cbca3bb-1c7d-497d-9ec1-b225a0e5a30a"
-					(reference "#PWR032")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)

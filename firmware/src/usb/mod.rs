@@ -1,4 +1,18 @@
-use embassy_futures::join::join;
+mod channel;
+pub mod info;
+
+use defmt::{
+    Format,
+    unwrap,
+};
+use embassy_executor::Spawner;
+use embassy_futures::{
+    join::join,
+    select::{
+        Either,
+        select,
+    },
+};
 use embassy_stm32::{
     Peri,
     bind_interrupts,
@@ -7,6 +21,7 @@ use embassy_stm32::{
         PA12,
         USB_OTG_FS,
     },
+    uid::uid_hex,
     usb::{
         Driver,
         InterruptHandler,
@@ -15,10 +30,15 @@ use embassy_stm32::{
 use embassy_usb::{
     Builder,
     Handler,
-    class::midi::device::{
-        MidiClass,
-        MidiClassConfig,
-        MidiClassState,
+    class::midi::{
+        MidiPacket,
+        MidiPacketError,
+        MidiPacketReader,
+        device::{
+            MidiClass,
+            MidiClassConfig,
+            MidiClassState,
+        },
     },
     control::{
         InResponse,
@@ -27,33 +47,27 @@ use embassy_usb::{
         Request,
         RequestType,
     },
+    driver::EndpointError,
     types::InterfaceNumber,
 };
+use heapless::{
+    CapacityError,
+    Vec,
+};
+use midly::live::LiveEvent;
 
-use crate::{
-    channel::{
-        self,
-        Command,
-    },
-    midi::{
-        self,
-        PacketReader,
-    },
+use crate::usb::channel::Channel;
+pub use crate::usb::channel::{
+    DeviceMessage,
+    HostMessage,
+    UsbProxy,
 };
 
-pub mod info {
-    pub use protocol::{
-        PRODUCT_ID,
-        VENDOR_ID,
-    };
-
-    pub const MANUFACTURER_NAME: &'static str = "switch";
-    pub const PRODUCT_NAME: &'static str = "aetherphone";
-
-    pub const DEVICE_INTERFACE_GUIDS: &[&str] = &["{6D39F0D2-9A44-4ACA-9AA9-CFF9AAC7A0AD}"];
-}
-
-pub const MAX_PACKET_SIZE: usize = 64;
+pub const MAX_PACKET_SIZE: usize = 0x40;
+const EP_OUT_BUFFER_SIZE: usize = 0x100;
+const DESCRIPTOR_BUFFER_SIZE: usize = 0x100;
+const CONTROL_BUF_SIZE: usize = 0x40;
+const CABLE_NUMBER: u8 = 0;
 
 #[allow(non_snake_case)]
 pub struct Peripherals {
@@ -66,9 +80,18 @@ bind_interrupts!(struct Irqs {
     OTG_FS => InterruptHandler<USB_OTG_FS>;
 });
 
+pub fn initialize(spawner: Spawner, peripherals: Peripherals) -> UsbProxy {
+    // create channels
+    let (channel, usb_proxy) = channel::new();
+
+    spawner.spawn(unwrap!(run(channel, peripherals)));
+
+    usb_proxy
+}
+
 #[embassy_executor::task]
-pub async fn run(peripherals: Peripherals, channel: channel::Sender) {
-    let mut ep_out_buffer = [0u8; 0x400];
+async fn run(channel: Channel, peripherals: Peripherals) {
+    let mut ep_out_buffer = [0u8; EP_OUT_BUFFER_SIZE];
     let mut config = embassy_stm32::usb::Config::default();
     config.vbus_detection = false;
 
@@ -85,14 +108,13 @@ pub async fn run(peripherals: Peripherals, channel: channel::Sender) {
     let mut config = embassy_usb::Config::new(info::VENDOR_ID, info::PRODUCT_ID);
     config.manufacturer = Some(info::MANUFACTURER_NAME);
     config.product = Some(info::PRODUCT_NAME);
-    // todo: either use unique device ID (RM 24.1) or flashed serial number.
-    config.serial_number = Some("00000001");
+    config.serial_number = Some(uid_hex());
 
     // buffers
-    let mut config_descriptor = [0; 256];
-    let mut bos_descriptor = [0; 256];
-    let mut msos_descriptor = [0; 256];
-    let mut control_buf = [0; 64];
+    let mut config_descriptor = [0; DESCRIPTOR_BUFFER_SIZE];
+    let mut bos_descriptor = [0; DESCRIPTOR_BUFFER_SIZE];
+    let mut msos_descriptor = [0; DESCRIPTOR_BUFFER_SIZE];
+    let mut control_buf = [0; CONTROL_BUF_SIZE];
 
     // these needs to be created before the builder
 
@@ -123,12 +145,13 @@ pub async fn run(peripherals: Peripherals, channel: channel::Sender) {
 
     let mut midi_class_config = MidiClassConfig::default();
     midi_class_config.n_out_jacks = 1;
+    midi_class_config.n_in_jacks = 1;
     midi_class_config.max_packet_size = defmt::unwrap!(MAX_PACKET_SIZE.try_into());
-    midi_class_config.interface_name = Some("hello-synth");
+    midi_class_config.interface_name = Some(info::PRODUCT_NAME);
 
     let midi_class =
         MidiClass::new_with_names(&mut builder, &mut midi_class_state, midi_class_config);
-    let midi_handler = MidiHandler::new(midi_class, channel);
+    let midi_handler = MidiHandler::new(midi_class, CABLE_NUMBER, channel);
 
     // create our vendor control interface
     {
@@ -143,15 +166,17 @@ pub async fn run(peripherals: Peripherals, channel: channel::Sender) {
     }
     builder.handler(&mut vendor_handler);
 
-    // build usb device driver and run it
+    // build usb device driver
     let mut usb = builder.build();
+
+    // run handlers
     join(usb.run(), midi_handler.run()).await;
 }
 
 struct VendorHandler {
     #[allow(unused)]
     vendor_interface: InterfaceNumber,
-    channel: channel::Sender,
+    channel: Channel,
 }
 
 impl VendorHandler {
@@ -244,7 +269,7 @@ impl Handler for VendorHandler {
                     }
 
                     self.channel
-                        .try_send_command(channel::Command::Vendor(message.command));
+                        .try_send_command(channel::HostMessage::Vendor(message.command));
 
                     Some(OutResponse::Accepted)
                 }
@@ -283,23 +308,23 @@ where
     D: embassy_usb::driver::Driver<'d>,
 {
     midi_class: MidiClass<'d, D>,
-    channel: channel::Sender,
-    usb_buffer: [u8; MAX_PACKET_SIZE],
-    packet_reader: PacketReader,
+    channel: Channel,
+    cable_number: u8,
+    buffer: [u8; MAX_PACKET_SIZE],
 }
 
 impl<'d, D> MidiHandler<'d, D>
 where
     D: embassy_usb::driver::Driver<'d>,
 {
-    fn new(midi_class: MidiClass<'d, D>, channel: channel::Sender) -> Self {
-        let usb_buffer = [0u8; MAX_PACKET_SIZE as usize];
+    fn new(midi_class: MidiClass<'d, D>, cable_number: u8, channel: Channel) -> Self {
+        let buffer = [0u8; MAX_PACKET_SIZE as usize];
 
         Self {
             midi_class,
             channel,
-            usb_buffer,
-            packet_reader: Default::default(),
+            cable_number,
+            buffer,
         }
     }
 
@@ -311,11 +336,17 @@ where
             self.midi_class.wait_connection().await;
             defmt::info!("MIDI connected");
 
+            // enable theremin's MIDI output
+            self.channel
+                .send_command(channel::HostMessage::EnableMidi { enable: true })
+                .await;
+
             loop {
-                if let Err(error) = self.handle_packet().await {
+                if let Err(error) = self.handle_connection().await {
                     defmt::error!("usb endpoint error: {:?}", error);
 
-                    self.channel.send_command(channel::Command::Reset).await;
+                    // reset theremin state
+                    self.channel.send_command(channel::HostMessage::Reset).await;
 
                     break;
                 }
@@ -323,91 +354,140 @@ where
         }
     }
 
-    async fn handle_packet(&mut self) -> Result<(), Error>
-    where
-        D: embassy_usb::driver::Driver<'d>,
-    {
-        let num_bytes = self
-            .midi_class
-            .read_packet(&mut self.usb_buffer[..])
-            .await?;
+    async fn handle_connection(&mut self) -> Result<(), Error> {
+        match select(
+            self.midi_class.read_packet(&mut self.buffer[..]),
+            self.channel.receive(),
+        )
+        .await
+        {
+            Either::First(result) => {
+                let num_bytes = result?;
+                let data = &self.buffer[..num_bytes];
 
-        let mut packets = self.packet_reader.parse(&self.usb_buffer[..num_bytes]);
+                match MidiPacketReader::new(data) {
+                    Ok(mut packet_reader) => {
+                        while let Some(packet) = packet_reader.next() {
+                            if packet.cable_number() == self.cable_number {
+                                match LiveEvent::parse(packet.event()) {
+                                    Ok(event) => {
+                                        defmt::trace!(
+                                            "midi live event: {:?}",
+                                            defmt::Debug2Format(&event)
+                                        );
 
-        while let Some(result) = packets.next() {
-            match result {
-                Ok(packet) => {
-                    let sender = &mut self.channel;
+                                        let event = event.to_static();
 
-                    defmt::trace!("midi live event: {:?}", defmt::Debug2Format(&packet.event));
-
-                    match packet.event {
-                        midly::live::LiveEvent::Midi { channel, message } => {
-                            let _channel = channel.as_int();
-
-                            match message {
-                                midly::MidiMessage::NoteOff { key, vel } => {
-                                    let _ = (key, vel);
-                                    // todo
-                                }
-                                midly::MidiMessage::NoteOn { key, vel } => {
-                                    let _ = (key, vel);
-                                    // todo
-                                }
-                                midly::MidiMessage::Controller { controller, value } => {
-                                    match controller.as_int() {
-                                        midi::cc::VOLUME => {
-                                            // todo
-                                        }
-                                        _ => {
-                                            defmt::debug!(
-                                                "midi unhandled controller: controller={=u8}, value={=u8}",
-                                                controller.as_int(),
-                                                value.as_int(),
-                                            );
-                                        }
+                                        self.channel
+                                            .send_command(channel::HostMessage::Midi { event })
+                                            .await;
                                     }
-                                }
-                                _ => {
-                                    defmt::debug!(
-                                        "midi unhandled midi message: {:?}",
-                                        defmt::Debug2Format(&message)
-                                    );
-                                }
-                            }
-                        }
-                        midly::live::LiveEvent::Common(event) => {
-                            match event {
-                                _ => {
-                                    defmt::debug!(
-                                        "midi unhandled common event: {:?}",
-                                        defmt::Debug2Format(&event)
-                                    );
-                                }
-                            }
-                        }
-                        midly::live::LiveEvent::Realtime(event) => {
-                            match event {
-                                midly::live::SystemRealtime::Reset
-                                | midly::live::SystemRealtime::Stop => {
-                                    sender.send_command(Command::Reset).await;
-                                }
-                                _ => {
-                                    defmt::debug!(
-                                        "midi unhandled realtime event: {:?}",
-                                        defmt::Debug2Format(&event)
-                                    );
+                                    Err(error) => {
+                                        defmt::error!(
+                                            "usb: failed to parse midi packet: {}",
+                                            defmt::Debug2Format(&error)
+                                        );
+                                    }
                                 }
                             }
                         }
                     }
+                    Err(error) => {
+                        defmt::error!("usb: failed to parse midi packet: {}", error);
+                    }
                 }
-                Err(error) => {
-                    defmt::error!("usb: failed to parse midi packet: {}", error);
+            }
+
+            Either::Second(message) => {
+                match message {
+                    DeviceMessage::Midi { event } => {
+                        if let Err(error) = self.send_midi_event(event).await {
+                            defmt::error!("usb: failed to write packet: {}", error);
+                        }
+                    }
                 }
             }
         }
 
         Ok(())
+    }
+
+    pub async fn send_midi_event(&mut self, event: LiveEvent<'_>) -> Result<(), PacketError> {
+        let mut event_buffer = EventBuffer::default();
+        event.write(&mut event_buffer)?;
+
+        let (packet, _length) = MidiPacket::try_encode(self.cable_number, event_buffer.bytes())?;
+        self.midi_class.write_packet(packet.as_bytes()).await?;
+
+        Ok(())
+    }
+}
+
+#[derive(Default)]
+struct EventBuffer {
+    buffer: Vec<u8, 8>,
+}
+
+impl EventBuffer {
+    pub fn bytes(&self) -> &[u8] {
+        &self.buffer
+    }
+}
+
+/*impl<'a> PacketWriter<'a> {
+    pub fn flush(mut self) -> Result<(), PacketError> {
+        let (packet, _) = MidiPacket::try_encode(self.cable_number, &self.buffer)?;
+
+        //defmt::debug!("sending MIDI: {=[u8]:02x}",
+        // packet.as_bytes().as_slice());
+
+        let mut buffer = [0; 16];
+        let mut packet_writer = MidiPacketWriter::new(&mut buffer);
+        packet_writer.write(packet)?;
+
+        let data = packet_writer.into_buf();
+
+        Ok(())
+    }
+
+    pub fn write_and_flush(mut self, event: LiveEvent<'_>) -> Result<(), PacketError> {
+        event.write(&mut self)?;
+        self.flush()?;
+        Ok(())
+    }
+}*/
+
+impl midly::io::Write for EventBuffer {
+    type Error = PacketError;
+    type Seekable = midly::io::NotSeekable<Self>;
+
+    fn write(&mut self, event: &[u8]) -> midly::io::WriteResult<Self> {
+        self.buffer
+            .extend_from_slice(event)
+            .map_err(PacketError::Buffer)
+    }
+
+    fn invalid_input(msg: &'static str) -> Self::Error {
+        PacketError::Midly(msg)
+    }
+}
+
+#[derive(Format)]
+pub enum PacketError {
+    Usb(MidiPacketError),
+    Midly(&'static str),
+    Buffer(CapacityError),
+    Endpoint(EndpointError),
+}
+
+impl From<MidiPacketError> for PacketError {
+    fn from(value: MidiPacketError) -> Self {
+        Self::Usb(value)
+    }
+}
+
+impl From<EndpointError> for PacketError {
+    fn from(value: EndpointError) -> Self {
+        Self::Endpoint(value)
     }
 }
