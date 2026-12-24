@@ -90,7 +90,7 @@ const MAX_RECEIVERS: usize = 1;
 // every 10ms that would be 200 rising edges.
 // but for a tone at e.g. 440Hz it would take 500ms to fill this buffer, so we
 // might want to make this smaller.
-const BUFFER_SIZE: usize = 512;
+const BUFFER_SIZE: usize = 1024;
 
 #[must_use]
 pub fn initialize(spawner: Spawner, peripherals: Peripherals) -> Detector {

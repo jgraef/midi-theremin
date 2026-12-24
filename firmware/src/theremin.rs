@@ -375,14 +375,12 @@ impl Reactor {
                         );*/
 
                         if self.enable_midi {
-                            self.usb
-                                .send(DeviceMessage::Midi {
-                                    event: LiveEvent::Midi {
-                                        channel: self.channel,
-                                        message,
-                                    },
-                                })
-                                .await;
+                            self.usb.try_send(DeviceMessage::Midi {
+                                event: LiveEvent::Midi {
+                                    channel: self.channel,
+                                    message,
+                                },
+                            });
                         }
                     }
                 }
@@ -478,12 +476,13 @@ pub struct KeyAndPitchBend {
 
 impl KeyAndPitchBend {
     fn from_normalized(x: f32) -> Self {
-        let x = x * 127.0;
+        let x = x * 48.0; // 4 octaves
 
         let key = libm::roundf(x);
         let pitch_bend = ((x - key) * 16384.0 + 8192.0).clamp(0.0, 16384.0);
 
-        let key = u7::from_int_lossy(key as u8);
+        let key = u7::from_int_lossy(key as u8 + 36);
+
         let pitch_bend = PitchBend(u14::from_int_lossy(pitch_bend as u16));
 
         Self { key, pitch_bend }

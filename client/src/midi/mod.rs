@@ -28,6 +28,7 @@ pub struct Args {
 #[derive(Debug, Subcommand)]
 enum Command {
     Read { name: String },
+    ReadController,
     Connect,
 }
 
@@ -43,7 +44,41 @@ pub async fn run(args: Args) -> Result<(), Error> {
             run_til_shutdown::<Result<(), Error>>(async move {
                 loop {
                     let event = device.receive().await?;
+
                     tracing::info!(?event);
+                }
+            })
+            .await
+            .transpose()?;
+        }
+        Command::ReadController => {
+            let mut device = MidiInput::open(NameContains::new(&"ThereMIDI"), MIDI_OPTIONS)?;
+
+            let mut left_value = 0;
+            let mut right_value = 0;
+
+            run_til_shutdown::<Result<(), Error>>(async move {
+                loop {
+                    let event = device.receive().await?;
+                    match event {
+                        LiveEvent::Midi {
+                            channel: _,
+                            message: MidiMessage::Controller { controller, value },
+                        } => {
+                            match controller.as_int() {
+                                16 => {
+                                    left_value = value.as_int();
+                                }
+                                17 => {
+                                    right_value = value.as_int();
+                                }
+                                _ => {}
+                            };
+
+                            tracing::info!(?left_value, ?right_value);
+                        }
+                        _ => {}
+                    }
                 }
             })
             .await
@@ -56,6 +91,21 @@ pub async fn run(args: Args) -> Result<(), Error> {
     }
 
     Ok(())
+}
+
+fn filter_event(event: &LiveEvent<'_>, controller: bool) -> bool {
+    if controller {
+        match event {
+            LiveEvent::Midi {
+                message: MidiMessage::Controller { .. },
+                ..
+            } => true,
+            _ => false,
+        }
+    }
+    else {
+        true
+    }
 }
 
 #[derive(Debug)]

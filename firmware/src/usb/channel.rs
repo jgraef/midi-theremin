@@ -87,4 +87,8 @@ impl UsbProxy {
     pub async fn send(&self, message: DeviceMessage) {
         self.sender.send(message).await;
     }
+
+    pub fn try_send(&self, message: DeviceMessage) {
+        let _ = self.sender.try_send(message);
+    }
 }
